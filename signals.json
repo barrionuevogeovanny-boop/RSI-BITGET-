@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T09:58:05.780Z",
-  "updated_ts": 1795946285780,
+  "updated": "2026-11-29T18:35:22.804Z",
+  "updated_ts": 1795977322804,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,155 +13,71 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
-      "buy": [
+      "sell": [
         {
-          "sym": "BNBUSDT",
-          "rsi": 17.7,
-          "price": 543.8,
-          "vol": 39456625.91941,
-          "label": "BAJO"
-        },
-        {
-          "sym": "MSTRBUSDT",
-          "rsi": 18.2,
-          "price": 78.78,
-          "vol": 3100451.63616,
-          "label": "BAJO"
-        },
-        {
-          "sym": "DODOUSDT",
-          "rsi": 18.2,
-          "price": 0.03887,
-          "vol": 2176774.067327,
-          "label": "BAJO"
-        },
-        {
-          "sym": "INJUSDT",
-          "rsi": 20.9,
-          "price": 6.028,
-          "vol": 4424873.54012,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "WBTCUSDT",
-          "rsi": 22,
-          "price": 58650.33,
-          "vol": 4968795.8430071,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "CRCLBUSDT",
-          "rsi": 22.3,
-          "price": 48.46,
-          "vol": 3168394.6966,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "AVAXUSDT",
-          "rsi": 22.5,
-          "price": 6.32,
-          "vol": 4708626.91046,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "XLMUSDT",
-          "rsi": 22.6,
-          "price": 0.1208,
-          "vol": 3719977.0459,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "ZECUSDT",
-          "rsi": 23.8,
-          "price": 700.1,
-          "vol": 69500514.77868,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "XRPUSDT",
-          "rsi": 23.8,
-          "price": 0.9203,
-          "vol": 41747653.52631,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "ENAUSDT",
-          "rsi": 23.9,
-          "price": 0.0978,
-          "vol": 7248244.468547,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "BTCUSDT",
-          "rsi": 24,
-          "price": 58623.66,
-          "vol": 590053563.6609226,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "BCHUSDT",
-          "rsi": 24.7,
-          "price": 204.8,
-          "vol": 4670900.1388,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "ADAUSDT",
-          "rsi": 25,
-          "price": 0.1415,
-          "vol": 7245179.91744,
-          "label": "SOBREVENDIDO"
+          "sym": "JSTUSDT",
+          "rsi": 88.7,
+          "price": 0.15384,
+          "vol": 2293515.521855,
+          "label": "MUY ALTO"
         }
       ],
-      "scanned": 81
+      "buy": [],
+      "scanned": 95
     },
     "1h": {
-      "sell": [],
-      "buy": [
+      "sell": [
         {
-          "sym": "DOTUSDT",
-          "rsi": 23.1,
-          "price": 0.626,
-          "vol": 2389026.37368,
-          "label": "SOBREVENDIDO"
+          "sym": "JSTUSDT",
+          "rsi": 85.7,
+          "price": 0.15384,
+          "vol": 2293515.521855,
+          "label": "MUY ALTO"
         },
         {
-          "sym": "DODOUSDT",
-          "rsi": 23.4,
-          "price": 0.03887,
-          "vol": 2176774.067327,
-          "label": "SOBREVENDIDO"
+          "sym": "KORUBUSDT",
+          "rsi": 81.7,
+          "price": 6.73,
+          "vol": 8401503.845,
+          "label": "ALTO"
         },
         {
-          "sym": "ADAUSDT",
-          "rsi": 24.2,
-          "price": 0.1415,
-          "vol": 7245179.91744,
-          "label": "SOBREVENDIDO"
+          "sym": "SKHYBUSDT",
+          "rsi": 81.3,
+          "price": 124.97,
+          "vol": 3294423.60672,
+          "label": "ALTO"
         },
         {
-          "sym": "XRPUSDT",
-          "rsi": 24.8,
-          "price": 0.9203,
-          "vol": 41747653.52631,
-          "label": "SOBREVENDIDO"
+          "sym": "EWYBUSDT",
+          "rsi": 80.9,
+          "price": 140.68,
+          "vol": 3740419.37349,
+          "label": "ALTO"
         }
       ],
-      "scanned": 81
+      "buy": [],
+      "scanned": 95
     },
     "4h": {
       "sell": [],
       "buy": [
         {
           "sym": "WLFIUSDT",
-          "rsi": 8.1,
-          "price": 0.0169,
-          "vol": 53598696.42029,
+          "rsi": 7.7,
+          "price": 0.016,
+          "vol": 33398231.20933,
           "label": "EXTREMO"
+        },
+        {
+          "sym": "METUSDT",
+          "rsi": 22.3,
+          "price": 0.1642,
+          "vol": 2183577.72861,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 81
+      "scanned": 95
     }
   }
 }
