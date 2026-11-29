@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T21:02:53.947Z",
-  "updated_ts": 1795899773947,
+  "updated": "2026-11-29T01:57:38.969Z",
+  "updated_ts": 1795917458969,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,57 +13,51 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
-      "buy": [],
-      "scanned": 80
-    },
-    "1h": {
       "sell": [
         {
-          "sym": "PARTIUSDT",
-          "rsi": 82.9,
-          "price": 0.0428,
-          "vol": 5855195.84804,
+          "sym": "THEUSDT",
+          "rsi": 80.1,
+          "price": 0.032,
+          "vol": 6218103.28402,
           "label": "ALTO"
         }
       ],
       "buy": [
         {
-          "sym": "WLFIUSDT",
-          "rsi": 18.1,
-          "price": 0.017,
-          "vol": 156032130.52735,
+          "sym": "XAIUSDT",
+          "rsi": 16.7,
+          "price": 0.00456,
+          "vol": 2291302.640546,
           "label": "BAJO"
-        },
-        {
-          "sym": "MMTUSDT",
-          "rsi": 20.6,
-          "price": 0.1239,
-          "vol": 8346261.4568,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "DOTUSDT",
-          "rsi": 22.9,
-          "price": 0.636,
-          "vol": 2023636.43824,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 80
+      "scanned": 82
+    },
+    "1h": {
+      "sell": [],
+      "buy": [
+        {
+          "sym": "XAIUSDT",
+          "rsi": 12.4,
+          "price": 0.00456,
+          "vol": 2291302.640546,
+          "label": "MUY BAJO"
+        }
+      ],
+      "scanned": 82
     },
     "4h": {
       "sell": [],
       "buy": [
         {
           "sym": "WLFIUSDT",
-          "rsi": 5.2,
-          "price": 0.017,
-          "vol": 156032130.52735,
-          "label": "EXTREMO"
+          "rsi": 11,
+          "price": 0.018,
+          "vol": 160940679.59621,
+          "label": "MUY BAJO"
         }
       ],
-      "scanned": 80
+      "scanned": 82
     }
   }
 }
