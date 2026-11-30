@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T09:03:11.700Z",
-  "updated_ts": 1796029391700,
+  "updated": "2026-11-30T22:22:33.590Z",
+  "updated_ts": 1796077353590,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,71 +14,64 @@
   "signals": {
     "15m": {
       "sell": [],
-      "buy": [
-        {
-          "sym": "OPGUSDT",
-          "rsi": 19,
-          "price": 0.1507,
-          "vol": 2171073.90842,
-          "label": "BAJO"
-        }
-      ],
-      "scanned": 105
+      "buy": [],
+      "scanned": 110
     },
     "1h": {
       "sell": [
         {
-          "sym": "EULUSDT",
-          "rsi": 82.2,
-          "price": 1.297,
-          "vol": 14819880.28765,
-          "label": "ALTO"
+          "sym": "JSTUSDT",
+          "rsi": 88.9,
+          "price": 0.17502,
+          "vol": 5045126.787464,
+          "label": "MUY ALTO"
         }
       ],
-      "buy": [],
-      "scanned": 105
+      "buy": [
+        {
+          "sym": "ACTUSDT",
+          "rsi": 20.2,
+          "price": 0.00703,
+          "vol": 3807387.451297,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 110
     },
     "4h": {
       "sell": [
         {
-          "sym": "EULUSDT",
-          "rsi": 89.1,
-          "price": 1.297,
-          "vol": 14819880.28765,
+          "sym": "JSTUSDT",
+          "rsi": 89.4,
+          "price": 0.17502,
+          "vol": 5045126.787464,
           "label": "MUY ALTO"
         },
         {
-          "sym": "YBUSDT",
-          "rsi": 82.6,
-          "price": 0.0776,
-          "vol": 3033685.36996,
+          "sym": "ANTBUSDT",
+          "rsi": 83.8,
+          "price": 105.34,
+          "vol": 16775625.12111,
           "label": "ALTO"
         }
       ],
       "buy": [
         {
           "sym": "WLFIUSDT",
-          "rsi": 10.1,
+          "rsi": 15.5,
           "price": 0.0133,
-          "vol": 30158276.00194,
-          "label": "MUY BAJO"
-        },
-        {
-          "sym": "METUSDT",
-          "rsi": 22.8,
-          "price": 0.1566,
-          "vol": 2390341.95184,
-          "label": "SOBREVENDIDO"
+          "vol": 31518851.76716,
+          "label": "BAJO"
         },
         {
           "sym": "BLURUSDT",
-          "rsi": 23.9,
-          "price": 0.00403,
-          "vol": 6393328.442768,
+          "rsi": 25,
+          "price": 0.00401,
+          "vol": 5679820.040298,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 105
+      "scanned": 110
     }
   }
 }
