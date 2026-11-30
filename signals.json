@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T00:43:28.387Z",
-  "updated_ts": 1795999408387,
+  "updated": "2026-11-30T09:03:11.700Z",
+  "updated_ts": 1796029391700,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,101 +13,72 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "EULUSDT",
-          "rsi": 92.2,
-          "price": 0.835,
-          "vol": 3084628.76843,
-          "label": "EXTREMO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
-          "sym": "WLFIUSDT",
-          "rsi": 20.7,
-          "price": 0.014,
-          "vol": 32626490.6668,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "BLURUSDT",
-          "rsi": 24.4,
-          "price": 0.00423,
-          "vol": 2998544.656962,
-          "label": "SOBREVENDIDO"
+          "sym": "OPGUSDT",
+          "rsi": 19,
+          "price": 0.1507,
+          "vol": 2171073.90842,
+          "label": "BAJO"
         }
       ],
-      "scanned": 100
+      "scanned": 105
     },
     "1h": {
       "sell": [
         {
           "sym": "EULUSDT",
-          "rsi": 83.9,
-          "price": 0.835,
-          "vol": 3084628.76843,
+          "rsi": 82.2,
+          "price": 1.297,
+          "vol": 14819880.28765,
+          "label": "ALTO"
+        }
+      ],
+      "buy": [],
+      "scanned": 105
+    },
+    "4h": {
+      "sell": [
+        {
+          "sym": "EULUSDT",
+          "rsi": 89.1,
+          "price": 1.297,
+          "vol": 14819880.28765,
+          "label": "MUY ALTO"
+        },
+        {
+          "sym": "YBUSDT",
+          "rsi": 82.6,
+          "price": 0.0776,
+          "vol": 3033685.36996,
           "label": "ALTO"
         }
       ],
       "buy": [
         {
-          "sym": "METUSDT",
-          "rsi": 22.3,
-          "price": 0.155,
-          "vol": 2350284.96809,
-          "label": "SOBREVENDIDO"
+          "sym": "WLFIUSDT",
+          "rsi": 10.1,
+          "price": 0.0133,
+          "vol": 30158276.00194,
+          "label": "MUY BAJO"
         },
         {
-          "sym": "WLFIUSDT",
-          "rsi": 22.4,
-          "price": 0.014,
-          "vol": 32626490.6668,
+          "sym": "METUSDT",
+          "rsi": 22.8,
+          "price": 0.1566,
+          "vol": 2390341.95184,
           "label": "SOBREVENDIDO"
         },
         {
           "sym": "BLURUSDT",
-          "rsi": 23.6,
-          "price": 0.00423,
-          "vol": 2998544.656962,
+          "rsi": 23.9,
+          "price": 0.00403,
+          "vol": 6393328.442768,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 100
-    },
-    "4h": {
-      "sell": [],
-      "buy": [
-        {
-          "sym": "WLFIUSDT",
-          "rsi": 6.7,
-          "price": 0.014,
-          "vol": 32626490.6668,
-          "label": "EXTREMO"
-        },
-        {
-          "sym": "METUSDT",
-          "rsi": 18.7,
-          "price": 0.155,
-          "vol": 2350284.96809,
-          "label": "BAJO"
-        },
-        {
-          "sym": "BLURUSDT",
-          "rsi": 22,
-          "price": 0.00423,
-          "vol": 2998544.656962,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "TRUMPUSDT",
-          "rsi": 22.5,
-          "price": 0.693,
-          "vol": 8589020.625769,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 100
+      "scanned": 105
     }
   }
 }
