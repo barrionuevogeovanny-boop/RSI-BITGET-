@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T10:59:57.417Z",
-  "updated_ts": 1796122797417,
+  "updated": "2026-12-02T08:43:30.459Z",
+  "updated_ts": 1796201010459,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,34 +13,27 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "QNTUSDT",
+          "rsi": 84,
+          "price": 152.14,
+          "vol": 7096835.8247,
+          "label": "ALTO"
+        }
+      ],
       "buy": [],
-      "scanned": 119
+      "scanned": 107
     },
     "1h": {
       "sell": [],
       "buy": [],
-      "scanned": 119
+      "scanned": 107
     },
     "4h": {
       "sell": [],
-      "buy": [
-        {
-          "sym": "KITEUSDT",
-          "rsi": 21.6,
-          "price": 0.1141,
-          "vol": 2682894.75598,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "WLFIUSDT",
-          "rsi": 23.3,
-          "price": 0.0137,
-          "vol": 20958954.45418,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 119
+      "buy": [],
+      "scanned": 107
     }
   }
 }
