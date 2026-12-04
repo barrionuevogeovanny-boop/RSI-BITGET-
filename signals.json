@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T07:14:38.604Z",
-  "updated_ts": 1796368478604,
+  "updated": "2026-12-04T15:59:55.282Z",
+  "updated_ts": 1796399995282,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -16,54 +16,89 @@
       "sell": [],
       "buy": [
         {
-          "sym": "PAXGUSDT",
-          "rsi": 19.4,
-          "price": 3625.73,
-          "vol": 28514709.061972,
-          "label": "BAJO"
-        },
-        {
-          "sym": "XAUTUSDT",
-          "rsi": 20,
-          "price": 3626.04,
-          "vol": 34146664.823648,
+          "sym": "NVDABUSDT",
+          "rsi": 21.8,
+          "price": 137.43,
+          "vol": 73114643.2475,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 147
+      "scanned": 130
     },
     "1h": {
-      "sell": [
+      "sell": [],
+      "buy": [
         {
-          "sym": "BIGTIMEUSDT",
-          "rsi": 84.5,
-          "price": 0.00559,
-          "vol": 2811814.48155,
-          "label": "ALTO"
+          "sym": "ZROUSDT",
+          "rsi": 20.4,
+          "price": 0.829,
+          "vol": 7741244.30709,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "NVDABUSDT",
+          "rsi": 22.1,
+          "price": 137.43,
+          "vol": 73114643.2475,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "APEUSDT",
+          "rsi": 24.4,
+          "price": 0.0435,
+          "vol": 3742637.590229,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "buy": [],
-      "scanned": 147
+      "scanned": 130
     },
     "4h": {
       "sell": [],
       "buy": [
         {
           "sym": "APEUSDT",
-          "rsi": 21.4,
-          "price": 0.0514,
-          "vol": 2821850.872631,
+          "rsi": 15,
+          "price": 0.0435,
+          "vol": 3742637.590229,
+          "label": "MUY BAJO"
+        },
+        {
+          "sym": "FRHCBUSDT",
+          "rsi": 16,
+          "price": 121.98,
+          "vol": 2056140.5612,
+          "label": "BAJO"
+        },
+        {
+          "sym": "XRPUSDT",
+          "rsi": 20.8,
+          "price": 0.8023,
+          "vol": 274324264.35685,
           "label": "SOBREVENDIDO"
         },
         {
           "sym": "WLFIUSDT",
-          "rsi": 24,
-          "price": 0.0104,
-          "vol": 19539730.788,
+          "rsi": 22.3,
+          "price": 0.0098,
+          "vol": 16453870.66733,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "POLUSDT",
+          "rsi": 22.9,
+          "price": 0.06631,
+          "vol": 5105957.739681,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "ZROUSDT",
+          "rsi": 24.1,
+          "price": 0.829,
+          "vol": 7741244.30709,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 146
+      "scanned": 129
     }
   }
 }
