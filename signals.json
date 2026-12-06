@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T21:23:46.758Z",
-  "updated_ts": 1796505826758,
+  "updated": "2026-12-06T02:30:07.196Z",
+  "updated_ts": 1796524207196,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,118 +15,96 @@
     "15m": {
       "sell": [],
       "buy": [],
-      "scanned": 149
+      "scanned": 123
     },
     "1h": {
       "sell": [],
-      "buy": [
-        {
-          "sym": "KAVAUSDT",
-          "rsi": 19.6,
-          "price": 0.02068,
-          "vol": 3228784.230678,
-          "label": "BAJO"
-        }
-      ],
-      "scanned": 149
+      "buy": [],
+      "scanned": 123
     },
     "4h": {
       "sell": [
         {
+          "sym": "STRKUSDT",
+          "rsi": 83.8,
+          "price": 0.06212,
+          "vol": 90249013.5515799,
+          "label": "ALTO"
+        },
+        {
           "sym": "CKBUSDT",
-          "rsi": 86.4,
-          "price": 0.001848,
-          "vol": 30410564.464923,
-          "label": "MUY ALTO"
+          "rsi": 82.6,
+          "price": 0.00177,
+          "vol": 35756747.192662,
+          "label": "ALTO"
         }
       ],
       "buy": [
         {
-          "sym": "APEUSDT",
-          "rsi": 12.4,
-          "price": 0.0341,
-          "vol": 2688307.45261,
+          "sym": "XPLUSDT",
+          "rsi": 14.5,
+          "price": 0.02412,
+          "vol": 16990275.450813,
           "label": "MUY BAJO"
         },
         {
           "sym": "TRXUSDT",
-          "rsi": 14.7,
-          "price": 0.2556,
-          "vol": 69471798.10689,
-          "label": "MUY BAJO"
-        },
-        {
-          "sym": "KAVAUSDT",
-          "rsi": 15.5,
-          "price": 0.02068,
-          "vol": 3228784.230678,
+          "rsi": 17.1,
+          "price": 0.2563,
+          "vol": 57412451.51265,
           "label": "BAJO"
         },
         {
-          "sym": "XPLUSDT",
-          "rsi": 15.7,
-          "price": 0.02502,
-          "vol": 31195111.998744,
-          "label": "BAJO"
-        },
-        {
-          "sym": "LUMIAUSDT",
-          "rsi": 18.5,
-          "price": 0.038,
-          "vol": 2054656.697796,
+          "sym": "APEUSDT",
+          "rsi": 17.6,
+          "price": 0.0351,
+          "vol": 2069020.320572,
           "label": "BAJO"
         },
         {
           "sym": "WLFIUSDT",
-          "rsi": 20.5,
-          "price": 0.0073,
-          "vol": 12229892.628,
+          "rsi": 21.5,
+          "price": 0.0072,
+          "vol": 9371965.01944,
           "label": "SOBREVENDIDO"
         },
         {
           "sym": "COMPUSDT",
-          "rsi": 20.7,
-          "price": 11.15,
-          "vol": 18591236.13263,
+          "rsi": 21.7,
+          "price": 11.26,
+          "vol": 11046806.25753,
           "label": "SOBREVENDIDO"
         },
         {
           "sym": "CHIPUSDT",
-          "rsi": 20.8,
-          "price": 0.0182,
-          "vol": 3103332.03015,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "POLUSDT",
-          "rsi": 22,
-          "price": 0.05899,
-          "vol": 7853478.395121,
+          "rsi": 21.8,
+          "price": 0.01822,
+          "vol": 2264472.71825,
           "label": "SOBREVENDIDO"
         },
         {
           "sym": "ZROUSDT",
-          "rsi": 24,
-          "price": 0.687,
-          "vol": 18651973.21945,
+          "rsi": 22.7,
+          "price": 0.678,
+          "vol": 13303419.32994,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "POLUSDT",
+          "rsi": 23.7,
+          "price": 0.05926,
+          "vol": 4384397.695514,
           "label": "SOBREVENDIDO"
         },
         {
           "sym": "LTCUSDT",
-          "rsi": 24.3,
-          "price": 32.66,
-          "vol": 50194337.05418,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "GIGGLEUSDT",
-          "rsi": 24.7,
-          "price": 14.74,
-          "vol": 2859778.99833,
+          "rsi": 23.8,
+          "price": 32.55,
+          "vol": 34571077.83898,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 149
+      "scanned": 123
     }
   }
 }
