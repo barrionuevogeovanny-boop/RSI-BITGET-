@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T10:45:57.134Z",
-  "updated_ts": 1796553957134,
+  "updated": "2026-12-06T18:54:04.883Z",
+  "updated_ts": 1796583244883,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,85 +13,35 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "APTUSDT",
-          "rsi": 83.4,
-          "price": 0.3562,
-          "vol": 8229035.639576,
-          "label": "ALTO"
-        },
-        {
-          "sym": "RAYUSDT",
-          "rsi": 81.3,
-          "price": 1.1469,
-          "vol": 2652328.3491,
-          "label": "ALTO"
-        },
-        {
-          "sym": "BCHUSDT",
-          "rsi": 81.1,
-          "price": 173,
-          "vol": 13592923.9812,
-          "label": "ALTO"
-        },
-        {
-          "sym": "LDOUSDT",
-          "rsi": 80.6,
-          "price": 0.1947,
-          "vol": 2316741.42494,
-          "label": "ALTO"
-        }
-      ],
-      "buy": [
-        {
-          "sym": "EURUSDT",
-          "rsi": 24.3,
-          "price": 1.0787,
-          "vol": 10476978.45145,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 117
+      "sell": [],
+      "buy": [],
+      "scanned": 108
     },
     "1h": {
       "sell": [],
-      "buy": [],
-      "scanned": 117
+      "buy": [
+        {
+          "sym": "FFUSDT",
+          "rsi": 15.2,
+          "price": 0.06876,
+          "vol": 2816046.305194,
+          "label": "BAJO"
+        }
+      ],
+      "scanned": 108
     },
     "4h": {
       "sell": [],
       "buy": [
         {
           "sym": "XPLUSDT",
-          "rsi": 16.3,
-          "price": 0.02429,
-          "vol": 15000904.925719,
-          "label": "BAJO"
-        },
-        {
-          "sym": "COMPUSDT",
-          "rsi": 21,
-          "price": 11.01,
-          "vol": 6611874.24148,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "WLFIUSDT",
-          "rsi": 24.7,
-          "price": 0.0074,
-          "vol": 7226341.41629,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "TRXUSDT",
-          "rsi": 24.8,
-          "price": 0.2591,
-          "vol": 44747552.08397,
+          "rsi": 23.6,
+          "price": 0.02466,
+          "vol": 14396260.619976,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 117
+      "scanned": 108
     }
   }
 }
