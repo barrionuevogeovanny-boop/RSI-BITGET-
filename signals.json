@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T09:05:14.615Z",
-  "updated_ts": 1796634314615,
+  "updated": "2026-12-07T22:45:38.964Z",
+  "updated_ts": 1796683538964,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,64 +14,41 @@
   "signals": {
     "15m": {
       "sell": [],
+      "buy": [],
+      "scanned": 107
+    },
+    "1h": {
+      "sell": [],
       "buy": [
         {
           "sym": "FFUSDT",
-          "rsi": 23.8,
-          "price": 0.05651,
-          "vol": 7177426.066301,
+          "rsi": 23,
+          "price": 0.04962,
+          "vol": 12460789.666322,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 109
-    },
-    "1h": {
-      "sell": [
-        {
-          "sym": "SAPIENUSDT",
-          "rsi": 93.1,
-          "price": 0.03582,
-          "vol": 3598823.994339,
-          "label": "EXTREMO"
-        },
-        {
-          "sym": "PEPEUSDT",
-          "rsi": 84.2,
-          "price": 0.00000382,
-          "vol": 105464010.94304489,
-          "label": "ALTO"
-        },
-        {
-          "sym": "MUBARAKUSDT",
-          "rsi": 82.8,
-          "price": 0.02864,
-          "vol": 6256226.161731,
-          "label": "ALTO"
-        }
-      ],
-      "buy": [
-        {
-          "sym": "FFUSDT",
-          "rsi": 11.3,
-          "price": 0.05651,
-          "vol": 7177426.066301,
-          "label": "MUY BAJO"
-        }
-      ],
-      "scanned": 109
+      "scanned": 107
     },
     "4h": {
       "sell": [],
       "buy": [
         {
           "sym": "FFUSDT",
-          "rsi": 16.8,
-          "price": 0.05651,
-          "vol": 7177426.066301,
-          "label": "BAJO"
+          "rsi": 13.6,
+          "price": 0.04962,
+          "vol": 12460789.666322,
+          "label": "MUY BAJO"
+        },
+        {
+          "sym": "TSLABUSDT",
+          "rsi": 21.1,
+          "price": 368.41,
+          "vol": 7944520.5917,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 109
+      "scanned": 107
     }
   }
 }
