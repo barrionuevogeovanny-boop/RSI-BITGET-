@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T18:54:04.883Z",
-  "updated_ts": 1796583244883,
+  "updated": "2026-12-07T00:50:22.483Z",
+  "updated_ts": 1796604622483,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,34 +14,63 @@
   "signals": {
     "15m": {
       "sell": [],
-      "buy": [],
-      "scanned": 108
+      "buy": [
+        {
+          "sym": "KORUBUSDT",
+          "rsi": 15.5,
+          "price": 6.99,
+          "vol": 10340053.9483,
+          "label": "BAJO"
+        },
+        {
+          "sym": "SNDKBUSDT",
+          "rsi": 23.3,
+          "price": 101.44,
+          "vol": 3207148.4317,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 101
     },
     "1h": {
       "sell": [],
       "buy": [
         {
           "sym": "FFUSDT",
-          "rsi": 15.2,
-          "price": 0.06876,
-          "vol": 2816046.305194,
-          "label": "BAJO"
+          "rsi": 14.1,
+          "price": 0.06423,
+          "vol": 4378041.804514,
+          "label": "MUY BAJO"
         }
       ],
-      "scanned": 108
+      "scanned": 101
     },
     "4h": {
       "sell": [],
       "buy": [
         {
+          "sym": "FFUSDT",
+          "rsi": 21.5,
+          "price": 0.06423,
+          "vol": 4378041.804514,
+          "label": "SOBREVENDIDO"
+        },
+        {
           "sym": "XPLUSDT",
-          "rsi": 23.6,
-          "price": 0.02466,
-          "vol": 14396260.619976,
+          "rsi": 21.8,
+          "price": 0.02317,
+          "vol": 14175468.819448,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "WLFIUSDT",
+          "rsi": 24.7,
+          "price": 0.0071,
+          "vol": 5847966.09447,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 108
+      "scanned": 101
     }
   }
 }
