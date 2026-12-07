@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T00:50:22.483Z",
-  "updated_ts": 1796604622483,
+  "updated": "2026-12-07T09:05:14.615Z",
+  "updated_ts": 1796634314615,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -16,61 +16,62 @@
       "sell": [],
       "buy": [
         {
-          "sym": "KORUBUSDT",
-          "rsi": 15.5,
-          "price": 6.99,
-          "vol": 10340053.9483,
-          "label": "BAJO"
-        },
-        {
-          "sym": "SNDKBUSDT",
-          "rsi": 23.3,
-          "price": 101.44,
-          "vol": 3207148.4317,
+          "sym": "FFUSDT",
+          "rsi": 23.8,
+          "price": 0.05651,
+          "vol": 7177426.066301,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 101
+      "scanned": 109
     },
     "1h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "SAPIENUSDT",
+          "rsi": 93.1,
+          "price": 0.03582,
+          "vol": 3598823.994339,
+          "label": "EXTREMO"
+        },
+        {
+          "sym": "PEPEUSDT",
+          "rsi": 84.2,
+          "price": 0.00000382,
+          "vol": 105464010.94304489,
+          "label": "ALTO"
+        },
+        {
+          "sym": "MUBARAKUSDT",
+          "rsi": 82.8,
+          "price": 0.02864,
+          "vol": 6256226.161731,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "FFUSDT",
-          "rsi": 14.1,
-          "price": 0.06423,
-          "vol": 4378041.804514,
+          "rsi": 11.3,
+          "price": 0.05651,
+          "vol": 7177426.066301,
           "label": "MUY BAJO"
         }
       ],
-      "scanned": 101
+      "scanned": 109
     },
     "4h": {
       "sell": [],
       "buy": [
         {
           "sym": "FFUSDT",
-          "rsi": 21.5,
-          "price": 0.06423,
-          "vol": 4378041.804514,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "XPLUSDT",
-          "rsi": 21.8,
-          "price": 0.02317,
-          "vol": 14175468.819448,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "WLFIUSDT",
-          "rsi": 24.7,
-          "price": 0.0071,
-          "vol": 5847966.09447,
-          "label": "SOBREVENDIDO"
+          "rsi": 16.8,
+          "price": 0.05651,
+          "vol": 7177426.066301,
+          "label": "BAJO"
         }
       ],
-      "scanned": 101
+      "scanned": 109
     }
   }
 }
