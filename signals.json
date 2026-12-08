@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T22:45:38.964Z",
-  "updated_ts": 1796683538964,
+  "updated": "2026-12-08T07:54:28.202Z",
+  "updated_ts": 1796716468202,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,41 +14,79 @@
   "signals": {
     "15m": {
       "sell": [],
-      "buy": [],
-      "scanned": 107
-    },
-    "1h": {
-      "sell": [],
       "buy": [
         {
-          "sym": "FFUSDT",
-          "rsi": 23,
-          "price": 0.04962,
-          "vol": 12460789.666322,
+          "sym": "INJUSDT",
+          "rsi": 24.5,
+          "price": 5.095,
+          "vol": 4583940.01825,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 107
+      "scanned": 112
+    },
+    "1h": {
+      "sell": [
+        {
+          "sym": "APEUSDT",
+          "rsi": 83.3,
+          "price": 0.0463,
+          "vol": 4521011.927855,
+          "label": "ALTO"
+        }
+      ],
+      "buy": [
+        {
+          "sym": "MOVRUSDT",
+          "rsi": 16.7,
+          "price": 0.547,
+          "vol": 3073675.621533,
+          "label": "BAJO"
+        },
+        {
+          "sym": "SNXXBUSDT",
+          "rsi": 24.1,
+          "price": 2.02,
+          "vol": 2312278.3391,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 112
     },
     "4h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "EDENUSDT",
+          "rsi": 88.2,
+          "price": 0.06134,
+          "vol": 7000267.778668,
+          "label": "MUY ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "FFUSDT",
-          "rsi": 13.6,
-          "price": 0.04962,
-          "vol": 12460789.666322,
-          "label": "MUY BAJO"
+          "rsi": 21.6,
+          "price": 0.05022,
+          "vol": 16281376.10701,
+          "label": "SOBREVENDIDO"
         },
         {
           "sym": "TSLABUSDT",
-          "rsi": 21.1,
-          "price": 368.41,
-          "vol": 7944520.5917,
+          "rsi": 22.8,
+          "price": 369.16,
+          "vol": 7722022.35863,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "MOVRUSDT",
+          "rsi": 24.9,
+          "price": 0.547,
+          "vol": 3073675.621533,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 107
+      "scanned": 112
     }
   }
 }
