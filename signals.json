@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T19:57:11.132Z",
-  "updated_ts": 1796759831132,
+  "updated": "2026-12-09T04:34:18.427Z",
+  "updated_ts": 1796790858427,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,51 +13,102 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
-      "buy": [
-        {
-          "sym": "ALGOUSDT",
-          "rsi": 22.6,
-          "price": 0.0992,
-          "vol": 13190177.2353,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 106
-    },
-    "1h": {
       "sell": [
         {
-          "sym": "ENAUSDT",
-          "rsi": 84.4,
-          "price": 0.1098,
-          "vol": 66382876.557342,
-          "label": "ALTO"
-        }
-      ],
-      "buy": [],
-      "scanned": 106
-    },
-    "4h": {
-      "sell": [
-        {
-          "sym": "EDENUSDT",
-          "rsi": 93.6,
-          "price": 0.0844,
-          "vol": 29394393.275144,
+          "sym": "KATUSDT",
+          "rsi": 90.4,
+          "price": 0.00291,
+          "vol": 2263909.41641,
           "label": "EXTREMO"
         }
       ],
       "buy": [
         {
-          "sym": "MOVRUSDT",
-          "rsi": 22.3,
-          "price": 0.477,
-          "vol": 6747525.279199,
+          "sym": "FETUSDT",
+          "rsi": 21.5,
+          "price": 0.0803,
+          "vol": 8877746.07725,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "ZKUSDT",
+          "rsi": 23.3,
+          "price": 0.006,
+          "vol": 4246109.536901,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 106
+      "scanned": 107
+    },
+    "1h": {
+      "sell": [
+        {
+          "sym": "KATUSDT",
+          "rsi": 87.1,
+          "price": 0.00291,
+          "vol": 2263909.41641,
+          "label": "MUY ALTO"
+        }
+      ],
+      "buy": [
+        {
+          "sym": "FETUSDT",
+          "rsi": 16.6,
+          "price": 0.0803,
+          "vol": 8877746.07725,
+          "label": "BAJO"
+        },
+        {
+          "sym": "ALGOUSDT",
+          "rsi": 20.4,
+          "price": 0.0934,
+          "vol": 12447171.6857,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "ICPUSDT",
+          "rsi": 23.7,
+          "price": 1.551,
+          "vol": 2816964.6489,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 107
+    },
+    "4h": {
+      "sell": [
+        {
+          "sym": "EDENUSDT",
+          "rsi": 94.7,
+          "price": 0.09249,
+          "vol": 41732569.240232,
+          "label": "EXTREMO"
+        },
+        {
+          "sym": "SNXXBUSDT",
+          "rsi": 87,
+          "price": 15.19,
+          "vol": 2237862.3942,
+          "label": "MUY ALTO"
+        }
+      ],
+      "buy": [
+        {
+          "sym": "FETUSDT",
+          "rsi": 21.6,
+          "price": 0.0803,
+          "vol": 8877746.07725,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "TSLABUSDT",
+          "rsi": 23.4,
+          "price": 358.55,
+          "vol": 3863476.14221,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 107
     }
   }
 }
