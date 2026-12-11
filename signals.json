@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T07:43:08.048Z",
-  "updated_ts": 1796888588048,
+  "updated": "2026-12-11T00:42:54.529Z",
+  "updated_ts": 1796949774529,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,72 +15,114 @@
     "15m": {
       "sell": [
         {
-          "sym": "NOMUSDT",
-          "rsi": 81.5,
-          "price": 0.001197,
-          "vol": 2965245.709516,
-          "label": "ALTO"
+          "sym": "BFUSDUSDT",
+          "rsi": 100,
+          "price": 0.9994,
+          "vol": 4699768.8144,
+          "label": "EXTREMO"
         }
       ],
       "buy": [
         {
-          "sym": "BFUSDUSDT",
-          "rsi": 24,
-          "price": 0.9994,
-          "vol": 7064747.0724,
+          "sym": "WLFIUSDT",
+          "rsi": 17.2,
+          "price": 0.0067,
+          "vol": 2171933.53405,
+          "label": "BAJO"
+        },
+        {
+          "sym": "CHIPUSDT",
+          "rsi": 19.9,
+          "price": 0.01829,
+          "vol": 4405090.40741,
+          "label": "BAJO"
+        },
+        {
+          "sym": "PAXGUSDT",
+          "rsi": 22.4,
+          "price": 3647.75,
+          "vol": 9462212.637067,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "XAUTUSDT",
+          "rsi": 23.4,
+          "price": 3650.6,
+          "vol": 33183927.546153,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 117
+      "scanned": 114
     },
     "1h": {
       "sell": [
         {
-          "sym": "NOMUSDT",
-          "rsi": 83,
-          "price": 0.001197,
-          "vol": 2965245.709516,
-          "label": "ALTO"
+          "sym": "WOOUSDT",
+          "rsi": 85.1,
+          "price": 0.0136,
+          "vol": 3806884.017225,
+          "label": "MUY ALTO"
         }
       ],
       "buy": [
         {
-          "sym": "1000CHEEMSUSDT",
-          "rsi": 15.3,
-          "price": 0.000238,
-          "vol": 5154858.881035,
-          "label": "BAJO"
+          "sym": "PAXGUSDT",
+          "rsi": 23,
+          "price": 3647.75,
+          "vol": 9462212.637067,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "FFUSDT",
+          "rsi": 23,
+          "price": 0.04358,
+          "vol": 7701252.075096,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "GOOGLBUSDT",
+          "rsi": 23.2,
+          "price": 269.71,
+          "vol": 10161084.92814,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "XAUTUSDT",
+          "rsi": 23.5,
+          "price": 3650.6,
+          "vol": 33183927.546153,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 117
+      "scanned": 114
     },
     "4h": {
       "sell": [
         {
-          "sym": "PORTALUSDT",
-          "rsi": 81.6,
-          "price": 0.0182,
-          "vol": 8467402.349214,
-          "label": "ALTO"
+          "sym": "WOOUSDT",
+          "rsi": 87.5,
+          "price": 0.0136,
+          "vol": 3806884.017225,
+          "label": "MUY ALTO"
         },
         {
-          "sym": "EDENUSDT",
-          "rsi": 80.7,
-          "price": 0.13799,
-          "vol": 51424998.375805,
+          "sym": "SHELLUSDT",
+          "rsi": 83.6,
+          "price": 0.03756,
+          "vol": 16244344.883886,
           "label": "ALTO"
         }
       ],
       "buy": [
         {
           "sym": "TSLABUSDT",
-          "rsi": 23.3,
-          "price": 352.18,
-          "vol": 4018470.61151,
+          "rsi": 20.1,
+          "price": 346.01,
+          "vol": 3114771.28901,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 117
+      "scanned": 114
     }
   }
 }
