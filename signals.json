@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T15:50:20.615Z",
-  "updated_ts": 1797004220615,
+  "updated": "2026-12-12T07:53:40.544Z",
+  "updated_ts": 1797062020544,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -16,56 +16,48 @@
       "sell": [],
       "buy": [
         {
-          "sym": "KITEUSDT",
-          "rsi": 24.5,
-          "price": 0.0935,
-          "vol": 6278227.64235,
+          "sym": "EURUSDT",
+          "rsi": 24.3,
+          "price": 1.078,
+          "vol": 4992952.59723,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 116
+      "scanned": 112
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "ATUSDT",
-          "rsi": 83.4,
-          "price": 0.1505,
-          "vol": 41349779.99697,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "KITEUSDT",
-          "rsi": 19.3,
-          "price": 0.0935,
-          "vol": 6278227.64235,
-          "label": "BAJO"
+          "rsi": 12.7,
+          "price": 0.0741,
+          "vol": 17920412.77625,
+          "label": "MUY BAJO"
         }
       ],
-      "scanned": 115
+      "scanned": 112
     },
     "4h": {
       "sell": [
         {
           "sym": "ATUSDT",
-          "rsi": 94.7,
-          "price": 0.1505,
-          "vol": 41349779.99697,
+          "rsi": 94.1,
+          "price": 0.1544,
+          "vol": 50240093.66015,
           "label": "EXTREMO"
         }
       ],
       "buy": [
         {
-          "sym": "GOOGLBUSDT",
-          "rsi": 24.9,
-          "price": 266.15,
-          "vol": 16629501.64779,
+          "sym": "KITEUSDT",
+          "rsi": 22.5,
+          "price": 0.0741,
+          "vol": 17920412.77625,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 115
+      "scanned": 111
     }
   }
 }
