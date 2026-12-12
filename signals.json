@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T07:53:40.544Z",
-  "updated_ts": 1797062020544,
+  "updated": "2026-12-12T23:31:27.881Z",
+  "updated_ts": 1797118287881,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,50 +14,33 @@
   "signals": {
     "15m": {
       "sell": [],
-      "buy": [
-        {
-          "sym": "EURUSDT",
-          "rsi": 24.3,
-          "price": 1.078,
-          "vol": 4992952.59723,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 112
+      "buy": [],
+      "scanned": 78
     },
     "1h": {
       "sell": [],
-      "buy": [
-        {
-          "sym": "KITEUSDT",
-          "rsi": 12.7,
-          "price": 0.0741,
-          "vol": 17920412.77625,
-          "label": "MUY BAJO"
-        }
-      ],
-      "scanned": 112
+      "buy": [],
+      "scanned": 78
     },
     "4h": {
       "sell": [
         {
           "sym": "ATUSDT",
-          "rsi": 94.1,
-          "price": 0.1544,
-          "vol": 50240093.66015,
-          "label": "EXTREMO"
-        }
-      ],
-      "buy": [
+          "rsi": 84.8,
+          "price": 0.1498,
+          "vol": 21000378.97464,
+          "label": "ALTO"
+        },
         {
-          "sym": "KITEUSDT",
-          "rsi": 22.5,
-          "price": 0.0741,
-          "vol": 17920412.77625,
-          "label": "SOBREVENDIDO"
+          "sym": "JOEUSDT",
+          "rsi": 81.3,
+          "price": 0.0219,
+          "vol": 2817374.179393,
+          "label": "ALTO"
         }
       ],
-      "scanned": 111
+      "buy": [],
+      "scanned": 77
     }
   }
 }
