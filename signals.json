@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T01:55:29.829Z",
-  "updated_ts": 1797213329829,
+  "updated": "2026-12-14T16:48:25.181Z",
+  "updated_ts": 1797266905181,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -16,56 +16,75 @@
       "sell": [],
       "buy": [
         {
-          "sym": "MSTRBUSDT",
-          "rsi": 19.5,
-          "price": 61.64,
-          "vol": 5124960.36714,
+          "sym": "HBARUSDT",
+          "rsi": 20.9,
+          "price": 0.04676,
+          "vol": 2595047.08094,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "SENTUSDT",
+          "rsi": 22.4,
+          "price": 0.02184,
+          "vol": 3118705.07836,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "XRPUSDT",
+          "rsi": 23.3,
+          "price": 0.764,
+          "vol": 60749492.94395,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "NEARUSDT",
+          "rsi": 24.7,
+          "price": 2.421,
+          "vol": 28477079.033,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "ADAUSDT",
+          "rsi": 24.8,
+          "price": 0.1216,
+          "vol": 8212580.03336,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 101
+    },
+    "1h": {
+      "sell": [],
+      "buy": [
+        {
+          "sym": "SENTUSDT",
+          "rsi": 16,
+          "price": 0.02184,
+          "vol": 3118705.07836,
+          "label": "BAJO"
+        },
+        {
+          "sym": "ATUSDT",
+          "rsi": 24.7,
+          "price": 0.0547,
+          "vol": 8048211.02797,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 101
+    },
+    "4h": {
+      "sell": [],
+      "buy": [
+        {
+          "sym": "MOVRUSDT",
+          "rsi": 17.3,
+          "price": 0.217,
+          "vol": 2370751.922994,
           "label": "BAJO"
         }
       ],
-      "scanned": 79
-    },
-    "1h": {
-      "sell": [
-        {
-          "sym": "BTTCUSDT",
-          "rsi": 95.2,
-          "price": 3.8e-7,
-          "vol": 2251129.36119874,
-          "label": "EXTREMO"
-        }
-      ],
-      "buy": [
-        {
-          "sym": "ATUSDT",
-          "rsi": 21.5,
-          "price": 0.0617,
-          "vol": 23853561.67314,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 79
-    },
-    "4h": {
-      "sell": [
-        {
-          "sym": "BTTCUSDT",
-          "rsi": 90.7,
-          "price": 3.8e-7,
-          "vol": 2251129.36119874,
-          "label": "EXTREMO"
-        }
-      ],
-      "buy": [
-        {
-          "sym": "ZAMAUSDT",
-          "rsi": 23.3,
-          "price": 0.03471,
-          "vol": 2307202.20716,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 79
+      "scanned": 101
     }
   }
 }
