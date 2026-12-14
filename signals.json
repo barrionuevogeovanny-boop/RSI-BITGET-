@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T10:12:57.298Z",
-  "updated_ts": 1797156777298,
+  "updated": "2026-12-14T01:55:29.829Z",
+  "updated_ts": 1797213329829,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,65 +13,59 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "TRXUSDT",
-          "rsi": 84.1,
-          "price": 0.2756,
-          "vol": 20314983.43526,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
-          "sym": "ATUSDT",
-          "rsi": 10.3,
-          "price": 0.0645,
-          "vol": 22773289.3095,
-          "label": "MUY BAJO"
-        },
-        {
-          "sym": "PORTALUSDT",
-          "rsi": 13.5,
-          "price": 0.01505,
-          "vol": 2960081.75747,
-          "label": "MUY BAJO"
+          "sym": "MSTRBUSDT",
+          "rsi": 19.5,
+          "price": 61.64,
+          "vol": 5124960.36714,
+          "label": "BAJO"
         }
       ],
-      "scanned": 82
+      "scanned": 79
     },
     "1h": {
       "sell": [
         {
-          "sym": "TRXUSDT",
-          "rsi": 84.2,
-          "price": 0.2756,
-          "vol": 20314983.43526,
-          "label": "ALTO"
+          "sym": "BTTCUSDT",
+          "rsi": 95.2,
+          "price": 3.8e-7,
+          "vol": 2251129.36119874,
+          "label": "EXTREMO"
         }
       ],
       "buy": [
         {
           "sym": "ATUSDT",
-          "rsi": 15.6,
-          "price": 0.0645,
-          "vol": 22773289.3095,
-          "label": "BAJO"
-        },
-        {
-          "sym": "PORTALUSDT",
-          "rsi": 21.8,
-          "price": 0.01505,
-          "vol": 2960081.75747,
+          "rsi": 21.5,
+          "price": 0.0617,
+          "vol": 23853561.67314,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 82
+      "scanned": 79
     },
     "4h": {
-      "sell": [],
-      "buy": [],
-      "scanned": 81
+      "sell": [
+        {
+          "sym": "BTTCUSDT",
+          "rsi": 90.7,
+          "price": 3.8e-7,
+          "vol": 2251129.36119874,
+          "label": "EXTREMO"
+        }
+      ],
+      "buy": [
+        {
+          "sym": "ZAMAUSDT",
+          "rsi": 23.3,
+          "price": 0.03471,
+          "vol": 2307202.20716,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 79
     }
   }
 }
