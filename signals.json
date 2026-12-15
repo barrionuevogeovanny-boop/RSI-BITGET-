@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T16:48:25.181Z",
-  "updated_ts": 1797266905181,
+  "updated": "2026-12-15T13:03:25.234Z",
+  "updated_ts": 1797339805234,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,77 +14,33 @@
   "signals": {
     "15m": {
       "sell": [],
-      "buy": [
-        {
-          "sym": "HBARUSDT",
-          "rsi": 20.9,
-          "price": 0.04676,
-          "vol": 2595047.08094,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "SENTUSDT",
-          "rsi": 22.4,
-          "price": 0.02184,
-          "vol": 3118705.07836,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "XRPUSDT",
-          "rsi": 23.3,
-          "price": 0.764,
-          "vol": 60749492.94395,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "NEARUSDT",
-          "rsi": 24.7,
-          "price": 2.421,
-          "vol": 28477079.033,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "ADAUSDT",
-          "rsi": 24.8,
-          "price": 0.1216,
-          "vol": 8212580.03336,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 101
+      "buy": [],
+      "scanned": 130
     },
     "1h": {
       "sell": [],
-      "buy": [
-        {
-          "sym": "SENTUSDT",
-          "rsi": 16,
-          "price": 0.02184,
-          "vol": 3118705.07836,
-          "label": "BAJO"
-        },
-        {
-          "sym": "ATUSDT",
-          "rsi": 24.7,
-          "price": 0.0547,
-          "vol": 8048211.02797,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 101
+      "buy": [],
+      "scanned": 130
     },
     "4h": {
       "sell": [],
       "buy": [
         {
-          "sym": "MOVRUSDT",
-          "rsi": 17.3,
-          "price": 0.217,
-          "vol": 2370751.922994,
+          "sym": "EWYBUSDT",
+          "rsi": 15.7,
+          "price": 120.53,
+          "vol": 3080120.00121,
           "label": "BAJO"
+        },
+        {
+          "sym": "KITEUSDT",
+          "rsi": 24.3,
+          "price": 0.0623,
+          "vol": 3347184.29164,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 101
+      "scanned": 130
     }
   }
 }
