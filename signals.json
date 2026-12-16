@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T06:27:19.693Z",
-  "updated_ts": 1797402439693,
+  "updated": "2026-12-16T17:28:52.422Z",
+  "updated_ts": 1797442132422,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -16,62 +16,89 @@
       "sell": [],
       "buy": [
         {
-          "sym": "PNUTUSDT",
-          "rsi": 18.4,
-          "price": 0.0115,
-          "vol": 5187267.75441,
+          "sym": "OPGUSDT",
+          "rsi": 16.4,
+          "price": 0.1338,
+          "vol": 4165269.52755,
           "label": "BAJO"
+        },
+        {
+          "sym": "XLMUSDT",
+          "rsi": 23.7,
+          "price": 0.1125,
+          "vol": 4825318.5941,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 135
+      "scanned": 127
     },
     "1h": {
       "sell": [],
       "buy": [
         {
-          "sym": "PNUTUSDT",
-          "rsi": 15.3,
-          "price": 0.0115,
-          "vol": 5187267.75441,
+          "sym": "XLMUSDT",
+          "rsi": 17.3,
+          "price": 0.1125,
+          "vol": 4825318.5941,
           "label": "BAJO"
+        },
+        {
+          "sym": "EURUSDT",
+          "rsi": 19.2,
+          "price": 1.0683,
+          "vol": 4747369.71343,
+          "label": "BAJO"
+        },
+        {
+          "sym": "PNUTUSDT",
+          "rsi": 20.5,
+          "price": 0.0082,
+          "vol": 6210593.14453,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "NEARUSDT",
+          "rsi": 22.7,
+          "price": 2.139,
+          "vol": 50440907.6416,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "SUIUSDT",
+          "rsi": 24,
+          "price": 0.5149,
+          "vol": 17442161.06629,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 135
+      "scanned": 127
     },
     "4h": {
-      "sell": [
-        {
-          "sym": "FRAXUSDT",
-          "rsi": 80.1,
-          "price": 0.2882,
-          "vol": 12315864.202,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
-          "rsi": 7.6,
-          "price": 0.0115,
-          "vol": 5187267.75441,
+          "rsi": 5.7,
+          "price": 0.0082,
+          "vol": 6210593.14453,
           "label": "EXTREMO"
         },
         {
           "sym": "KITEUSDT",
-          "rsi": 20.1,
-          "price": 0.059,
-          "vol": 3361672.29061,
+          "rsi": 22.7,
+          "price": 0.057,
+          "vol": 2229717.29191,
           "label": "SOBREVENDIDO"
         },
         {
           "sym": "EWYBUSDT",
-          "rsi": 22.9,
-          "price": 120.84,
-          "vol": 7586047.04041,
+          "rsi": 24,
+          "price": 120.63,
+          "vol": 5479933.96267,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 135
+      "scanned": 127
     }
   }
 }
