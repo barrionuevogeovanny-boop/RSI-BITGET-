@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T17:28:52.422Z",
-  "updated_ts": 1797442132422,
+  "updated": "2026-12-16T23:30:12.632Z",
+  "updated_ts": 1797463812632,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,42 +13,29 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
-      "buy": [
+      "sell": [
         {
-          "sym": "OPGUSDT",
-          "rsi": 16.4,
-          "price": 0.1338,
-          "vol": 4165269.52755,
-          "label": "BAJO"
-        },
-        {
-          "sym": "XLMUSDT",
-          "rsi": 23.7,
-          "price": 0.1125,
-          "vol": 4825318.5941,
-          "label": "SOBREVENDIDO"
+          "sym": "SENTUSDT",
+          "rsi": 80.3,
+          "price": 0.02716,
+          "vol": 4874885.90492,
+          "label": "ALTO"
         }
       ],
-      "scanned": 127
+      "buy": [],
+      "scanned": 125
     },
     "1h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "SENTUSDT",
+          "rsi": 80.2,
+          "price": 0.02716,
+          "vol": 4874885.90492,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
-        {
-          "sym": "XLMUSDT",
-          "rsi": 17.3,
-          "price": 0.1125,
-          "vol": 4825318.5941,
-          "label": "BAJO"
-        },
-        {
-          "sym": "EURUSDT",
-          "rsi": 19.2,
-          "price": 1.0683,
-          "vol": 4747369.71343,
-          "label": "BAJO"
-        },
         {
           "sym": "PNUTUSDT",
           "rsi": 20.5,
@@ -57,21 +44,14 @@
           "label": "SOBREVENDIDO"
         },
         {
-          "sym": "NEARUSDT",
-          "rsi": 22.7,
-          "price": 2.139,
-          "vol": 50440907.6416,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "SUIUSDT",
-          "rsi": 24,
-          "price": 0.5149,
-          "vol": 17442161.06629,
+          "sym": "SOXSBUSDT",
+          "rsi": 20.8,
+          "price": 42.9,
+          "vol": 15509242.549,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 127
+      "scanned": 125
     },
     "4h": {
       "sell": [],
@@ -82,23 +62,9 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "EXTREMO"
-        },
-        {
-          "sym": "KITEUSDT",
-          "rsi": 22.7,
-          "price": 0.057,
-          "vol": 2229717.29191,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "EWYBUSDT",
-          "rsi": 24,
-          "price": 120.63,
-          "vol": 5479933.96267,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 127
+      "scanned": 125
     }
   }
 }
