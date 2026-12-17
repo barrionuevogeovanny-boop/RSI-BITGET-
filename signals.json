@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T23:30:12.632Z",
-  "updated_ts": 1797463812632,
+  "updated": "2026-12-17T03:28:06.550Z",
+  "updated_ts": 1797478086550,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,10 +15,31 @@
     "15m": {
       "sell": [
         {
-          "sym": "SENTUSDT",
-          "rsi": 80.3,
-          "price": 0.02716,
-          "vol": 4874885.90492,
+          "sym": "NOTUSDT",
+          "rsi": 92.2,
+          "price": 0.000483,
+          "vol": 6274439.860385,
+          "label": "EXTREMO"
+        },
+        {
+          "sym": "LINKUSDT",
+          "rsi": 83.2,
+          "price": 7.23,
+          "vol": 12319283.00948,
+          "label": "ALTO"
+        },
+        {
+          "sym": "WOOUSDT",
+          "rsi": 82.7,
+          "price": 0.01278,
+          "vol": 2615610.779344,
+          "label": "ALTO"
+        },
+        {
+          "sym": "HYPEUSDT",
+          "rsi": 81.6,
+          "price": 66.63,
+          "vol": 43793772.97129,
           "label": "ALTO"
         }
       ],
@@ -28,11 +49,11 @@
     "1h": {
       "sell": [
         {
-          "sym": "SENTUSDT",
-          "rsi": 80.2,
-          "price": 0.02716,
-          "vol": 4874885.90492,
-          "label": "ALTO"
+          "sym": "NOTUSDT",
+          "rsi": 97.2,
+          "price": 0.000483,
+          "vol": 6274439.860385,
+          "label": "EXTREMO"
         }
       ],
       "buy": [
@@ -45,16 +66,24 @@
         },
         {
           "sym": "SOXSBUSDT",
-          "rsi": 20.8,
-          "price": 42.9,
-          "vol": 15509242.549,
+          "rsi": 22.9,
+          "price": 42.02,
+          "vol": 16945936.3204,
           "label": "SOBREVENDIDO"
         }
       ],
       "scanned": 125
     },
     "4h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "NOTUSDT",
+          "rsi": 93.3,
+          "price": 0.000483,
+          "vol": 6274439.860385,
+          "label": "EXTREMO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
