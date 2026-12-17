@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T03:28:06.550Z",
-  "updated_ts": 1797478086550,
+  "updated": "2026-12-17T10:21:03.181Z",
+  "updated_ts": 1797502863181,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,45 +15,45 @@
     "15m": {
       "sell": [
         {
-          "sym": "NOTUSDT",
-          "rsi": 92.2,
-          "price": 0.000483,
-          "vol": 6274439.860385,
+          "sym": "EGLDUSDT",
+          "rsi": 96.4,
+          "price": 2.234,
+          "vol": 3712926.49432,
           "label": "EXTREMO"
         },
         {
-          "sym": "LINKUSDT",
-          "rsi": 83.2,
-          "price": 7.23,
-          "vol": 12319283.00948,
+          "sym": "WLDUSDT",
+          "rsi": 80.7,
+          "price": 0.2059,
+          "vol": 17106123.58697,
           "label": "ALTO"
         },
         {
-          "sym": "WOOUSDT",
-          "rsi": 82.7,
-          "price": 0.01278,
-          "vol": 2615610.779344,
-          "label": "ALTO"
-        },
-        {
-          "sym": "HYPEUSDT",
-          "rsi": 81.6,
-          "price": 66.63,
-          "vol": 43793772.97129,
+          "sym": "FILUSDT",
+          "rsi": 80.7,
+          "price": 0.4176,
+          "vol": 4022558.696438,
           "label": "ALTO"
         }
       ],
       "buy": [],
-      "scanned": 125
+      "scanned": 113
     },
     "1h": {
       "sell": [
         {
-          "sym": "NOTUSDT",
-          "rsi": 97.2,
-          "price": 0.000483,
-          "vol": 6274439.860385,
+          "sym": "EGLDUSDT",
+          "rsi": 92.1,
+          "price": 2.234,
+          "vol": 3712926.49432,
           "label": "EXTREMO"
+        },
+        {
+          "sym": "NVDABUSDT",
+          "rsi": 81.2,
+          "price": 129.42,
+          "vol": 50483351.00208,
+          "label": "ALTO"
         }
       ],
       "buy": [
@@ -66,22 +66,22 @@
         },
         {
           "sym": "SOXSBUSDT",
-          "rsi": 22.9,
-          "price": 42.02,
-          "vol": 16945936.3204,
+          "rsi": 22.2,
+          "price": 39.8,
+          "vol": 18484817.5887,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 125
+      "scanned": 113
     },
     "4h": {
       "sell": [
         {
-          "sym": "NOTUSDT",
-          "rsi": 93.3,
-          "price": 0.000483,
-          "vol": 6274439.860385,
-          "label": "EXTREMO"
+          "sym": "EGLDUSDT",
+          "rsi": 80.8,
+          "price": 2.234,
+          "vol": 3712926.49432,
+          "label": "ALTO"
         }
       ],
       "buy": [
@@ -93,7 +93,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 125
+      "scanned": 113
     }
   }
 }
