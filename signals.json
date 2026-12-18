@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T20:44:30.743Z",
-  "updated_ts": 1797626670743,
+  "updated": "2026-12-18T23:55:24.717Z",
+  "updated_ts": 1797638124717,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,10 +15,32 @@
     "15m": {
       "sell": [],
       "buy": [],
-      "scanned": 99
+      "scanned": 98
     },
     "1h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "VIRTUALUSDT",
+          "rsi": 89.4,
+          "price": 0.3165,
+          "vol": 2900877.2542,
+          "label": "MUY ALTO"
+        },
+        {
+          "sym": "QQQBUSDT",
+          "rsi": 80.5,
+          "price": 679.12,
+          "vol": 3069995.82705,
+          "label": "ALTO"
+        },
+        {
+          "sym": "TQQQBUSDT",
+          "rsi": 80.3,
+          "price": 54.13,
+          "vol": 2613855.7282,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -26,18 +48,25 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "GALAUSDT",
+          "rsi": 22.9,
+          "price": 0.000979,
+          "vol": 5432620.360805,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 99
+      "scanned": 98
     },
     "4h": {
       "sell": [
         {
-          "sym": "MMTUSDT",
-          "rsi": 93,
-          "price": 0.1736,
-          "vol": 19535101.33486,
-          "label": "EXTREMO"
+          "sym": "CRWVBUSDT",
+          "rsi": 80.8,
+          "price": 56.12,
+          "vol": 2220742.6053,
+          "label": "ALTO"
         }
       ],
       "buy": [
@@ -47,9 +76,16 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "EXTREMO"
+        },
+        {
+          "sym": "SOXSBUSDT",
+          "rsi": 24,
+          "price": 32.52,
+          "vol": 14455462.9011,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 99
+      "scanned": 98
     }
   }
 }
