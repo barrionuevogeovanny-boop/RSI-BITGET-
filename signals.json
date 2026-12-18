@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T16:29:26.349Z",
-  "updated_ts": 1797611366349,
+  "updated": "2026-12-18T20:44:30.743Z",
+  "updated_ts": 1797626670743,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,63 +13,12 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "EDENUSDT",
-          "rsi": 85.7,
-          "price": 0.09456,
-          "vol": 23470775.08952,
-          "label": "MUY ALTO"
-        },
-        {
-          "sym": "LISTAUSDT",
-          "rsi": 80.8,
-          "price": 0.1353,
-          "vol": 9090045.30885,
-          "label": "ALTO"
-        },
-        {
-          "sym": "QQQBUSDT",
-          "rsi": 80.6,
-          "price": 674.22,
-          "vol": 2830946.02551,
-          "label": "ALTO"
-        },
-        {
-          "sym": "TSLABUSDT",
-          "rsi": 80.3,
-          "price": 391.01,
-          "vol": 2491669.30723,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [],
-      "scanned": 102
+      "scanned": 99
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "LISTAUSDT",
-          "rsi": 96.3,
-          "price": 0.1353,
-          "vol": 9090045.30885,
-          "label": "EXTREMO"
-        },
-        {
-          "sym": "EDENUSDT",
-          "rsi": 85.7,
-          "price": 0.09456,
-          "vol": 23470775.08952,
-          "label": "MUY ALTO"
-        },
-        {
-          "sym": "TSLABUSDT",
-          "rsi": 80.8,
-          "price": 391.01,
-          "vol": 2491669.30723,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -79,23 +28,16 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 102
+      "scanned": 99
     },
     "4h": {
       "sell": [
         {
-          "sym": "LISTAUSDT",
-          "rsi": 96.2,
-          "price": 0.1353,
-          "vol": 9090045.30885,
-          "label": "EXTREMO"
-        },
-        {
           "sym": "MMTUSDT",
-          "rsi": 89,
-          "price": 0.1513,
-          "vol": 8699594.34673,
-          "label": "MUY ALTO"
+          "rsi": 93,
+          "price": 0.1736,
+          "vol": 19535101.33486,
+          "label": "EXTREMO"
         }
       ],
       "buy": [
@@ -107,7 +49,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 102
+      "scanned": 99
     }
   }
 }
