@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T04:18:16.007Z",
-  "updated_ts": 1797567496007,
+  "updated": "2026-12-18T10:39:00.759Z",
+  "updated_ts": 1797590340759,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,20 +13,51 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
-      "buy": [],
-      "scanned": 103
-    },
-    "1h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "LISTAUSDT",
+          "rsi": 88.8,
+          "price": 0.109,
+          "vol": 2243060.7697,
+          "label": "MUY ALTO"
+        }
+      ],
       "buy": [
         {
-          "sym": "PROMUSDT",
-          "rsi": 19.9,
-          "price": 3.718,
-          "vol": 5547893.98749,
-          "label": "BAJO"
+          "sym": "PAXGUSDT",
+          "rsi": 21.3,
+          "price": 3626.35,
+          "vol": 4979056.94083,
+          "label": "SOBREVENDIDO"
         },
+        {
+          "sym": "POLUSDT",
+          "rsi": 22.1,
+          "price": 0.05809,
+          "vol": 2015310.768268,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "XAUTUSDT",
+          "rsi": 22.2,
+          "price": 3633.47,
+          "vol": 10919928.033286,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 102
+    },
+    "1h": {
+      "sell": [
+        {
+          "sym": "LISTAUSDT",
+          "rsi": 90,
+          "price": 0.109,
+          "vol": 2243060.7697,
+          "label": "MUY ALTO"
+        }
+      ],
+      "buy": [
         {
           "sym": "PNUTUSDT",
           "rsi": 20.5,
@@ -35,16 +66,23 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 103
+      "scanned": 102
     },
     "4h": {
       "sell": [
         {
+          "sym": "LISTAUSDT",
+          "rsi": 92.6,
+          "price": 0.109,
+          "vol": 2243060.7697,
+          "label": "EXTREMO"
+        },
+        {
           "sym": "MMTUSDT",
-          "rsi": 83,
-          "price": 0.1364,
-          "vol": 6163096.40545,
-          "label": "ALTO"
+          "rsi": 85.3,
+          "price": 0.1412,
+          "vol": 7351567.75205,
+          "label": "MUY ALTO"
         }
       ],
       "buy": [
@@ -57,13 +95,13 @@
         },
         {
           "sym": "PROMUSDT",
-          "rsi": 19.7,
-          "price": 3.718,
-          "vol": 5547893.98749,
-          "label": "BAJO"
+          "rsi": 24.7,
+          "price": 3.785,
+          "vol": 6659940.16784,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 103
+      "scanned": 102
     }
   }
 }
