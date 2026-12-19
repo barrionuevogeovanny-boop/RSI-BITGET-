@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T23:55:24.717Z",
-  "updated_ts": 1797638124717,
+  "updated": "2026-12-19T03:43:32.050Z",
+  "updated_ts": 1797651812050,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,31 +13,54 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
-      "buy": [],
-      "scanned": 98
+      "sell": [
+        {
+          "sym": "MARSCOINUSDT",
+          "rsi": 83.6,
+          "price": 0.0448,
+          "vol": 4549072.94087,
+          "label": "ALTO"
+        }
+      ],
+      "buy": [
+        {
+          "sym": "LISTAUSDT",
+          "rsi": 22.6,
+          "price": 0.0945,
+          "vol": 16681352.93627,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 101
     },
     "1h": {
       "sell": [
         {
-          "sym": "VIRTUALUSDT",
-          "rsi": 89.4,
-          "price": 0.3165,
-          "vol": 2900877.2542,
-          "label": "MUY ALTO"
-        },
-        {
-          "sym": "QQQBUSDT",
-          "rsi": 80.5,
-          "price": 679.12,
-          "vol": 3069995.82705,
+          "sym": "MARSCOINUSDT",
+          "rsi": 83.1,
+          "price": 0.0448,
+          "vol": 4549072.94087,
           "label": "ALTO"
         },
         {
-          "sym": "TQQQBUSDT",
-          "rsi": 80.3,
-          "price": 54.13,
-          "vol": 2613855.7282,
+          "sym": "FILUSDT",
+          "rsi": 82,
+          "price": 0.4786,
+          "vol": 10113233.227936,
+          "label": "ALTO"
+        },
+        {
+          "sym": "PUMPUSDT",
+          "rsi": 81.2,
+          "price": 0.002871,
+          "vol": 9334826.564949,
+          "label": "ALTO"
+        },
+        {
+          "sym": "AEROUSDT",
+          "rsi": 80.1,
+          "price": 0.3877,
+          "vol": 2450911.2835,
           "label": "ALTO"
         }
       ],
@@ -48,24 +71,38 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "GALAUSDT",
-          "rsi": 22.9,
-          "price": 0.000979,
-          "vol": 5432620.360805,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 98
+      "scanned": 101
     },
     "4h": {
       "sell": [
         {
+          "sym": "AEROUSDT",
+          "rsi": 82.8,
+          "price": 0.3877,
+          "vol": 2450911.2835,
+          "label": "ALTO"
+        },
+        {
+          "sym": "MARSCOINUSDT",
+          "rsi": 81.4,
+          "price": 0.0448,
+          "vol": 4549072.94087,
+          "label": "ALTO"
+        },
+        {
           "sym": "CRWVBUSDT",
-          "rsi": 80.8,
-          "price": 56.12,
-          "vol": 2220742.6053,
+          "rsi": 81,
+          "price": 56.26,
+          "vol": 2192953.4699,
+          "label": "ALTO"
+        },
+        {
+          "sym": "VIRTUALUSDT",
+          "rsi": 80.1,
+          "price": 0.3174,
+          "vol": 4145611.78184,
           "label": "ALTO"
         }
       ],
@@ -79,13 +116,13 @@
         },
         {
           "sym": "SOXSBUSDT",
-          "rsi": 24,
-          "price": 32.52,
-          "vol": 14455462.9011,
+          "rsi": 25,
+          "price": 32.8,
+          "vol": 11897754.3009,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 98
+      "scanned": 101
     }
   }
 }
