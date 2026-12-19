@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T15:10:28.536Z",
-  "updated_ts": 1797693028536,
+  "updated": "2026-12-19T19:05:45.901Z",
+  "updated_ts": 1797707145901,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,8 +14,16 @@
   "signals": {
     "15m": {
       "sell": [],
-      "buy": [],
-      "scanned": 97
+      "buy": [
+        {
+          "sym": "SOXLBUSDT",
+          "rsi": 22.8,
+          "price": 44.39,
+          "vol": 8858038.51396,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 88
     },
     "1h": {
       "sell": [],
@@ -28,36 +36,22 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 97
+      "scanned": 88
     },
     "4h": {
       "sell": [
         {
-          "sym": "MMTUSDT",
-          "rsi": 87.8,
-          "price": 0.1934,
-          "vol": 51332924.42952,
-          "label": "MUY ALTO"
-        },
-        {
           "sym": "AEROUSDT",
-          "rsi": 86,
-          "price": 0.4006,
-          "vol": 2674294.34431,
-          "label": "MUY ALTO"
-        },
-        {
-          "sym": "MORPHOUSDT",
-          "rsi": 83.2,
-          "price": 1.701,
-          "vol": 3299406.33908,
+          "rsi": 84.7,
+          "price": 0.4003,
+          "vol": 2884525.76775,
           "label": "ALTO"
         },
         {
-          "sym": "INITUSDT",
-          "rsi": 81.1,
-          "price": 0.3179,
-          "vol": 22930266.173235,
+          "sym": "MORPHOUSDT",
+          "rsi": 82.7,
+          "price": 1.716,
+          "vol": 3957085.37823,
           "label": "ALTO"
         }
       ],
@@ -70,7 +64,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 97
+      "scanned": 88
     }
   }
 }
