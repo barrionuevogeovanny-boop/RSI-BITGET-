@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T09:39:35.998Z",
-  "updated_ts": 1797673175998,
+  "updated": "2026-12-19T15:10:28.536Z",
+  "updated_ts": 1797693028536,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,50 +13,12 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "TAOUSDT",
-          "rsi": 80.2,
-          "price": 179.3,
-          "vol": 12376916.37605,
-          "label": "ALTO"
-        }
-      ],
-      "buy": [
-        {
-          "sym": "XUSDUSDT",
-          "rsi": 20.4,
-          "price": 1.0006,
-          "vol": 3569012.4883,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 103
+      "sell": [],
+      "buy": [],
+      "scanned": 97
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "MORPHOUSDT",
-          "rsi": 90,
-          "price": 1.685,
-          "vol": 2193866.22145,
-          "label": "MUY ALTO"
-        },
-        {
-          "sym": "APTUSDT",
-          "rsi": 84.4,
-          "price": 0.3877,
-          "vol": 2009302.056972,
-          "label": "ALTO"
-        },
-        {
-          "sym": "TAOUSDT",
-          "rsi": 82.4,
-          "price": 179.3,
-          "vol": 12376916.37605,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -66,36 +28,36 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 103
+      "scanned": 97
     },
     "4h": {
       "sell": [
         {
           "sym": "MMTUSDT",
-          "rsi": 85.9,
-          "price": 0.182,
-          "vol": 28884337.46035,
+          "rsi": 87.8,
+          "price": 0.1934,
+          "vol": 51332924.42952,
           "label": "MUY ALTO"
         },
         {
           "sym": "AEROUSDT",
-          "rsi": 84.2,
-          "price": 0.3923,
-          "vol": 2706319.39593,
-          "label": "ALTO"
+          "rsi": 86,
+          "price": 0.4006,
+          "vol": 2674294.34431,
+          "label": "MUY ALTO"
         },
         {
           "sym": "MORPHOUSDT",
-          "rsi": 82.9,
-          "price": 1.685,
-          "vol": 2193866.22145,
+          "rsi": 83.2,
+          "price": 1.701,
+          "vol": 3299406.33908,
           "label": "ALTO"
         },
         {
-          "sym": "CRWVBUSDT",
-          "rsi": 80.2,
-          "price": 56.2,
-          "vol": 2174295.1894,
+          "sym": "INITUSDT",
+          "rsi": 81.1,
+          "price": 0.3179,
+          "vol": 22930266.173235,
           "label": "ALTO"
         }
       ],
@@ -106,16 +68,9 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "EXTREMO"
-        },
-        {
-          "sym": "SOXSBUSDT",
-          "rsi": 24.9,
-          "price": 32.72,
-          "vol": 8964958.2243,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 103
+      "scanned": 97
     }
   }
 }
