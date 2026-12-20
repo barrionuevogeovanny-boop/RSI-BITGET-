@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T16:09:36.594Z",
-  "updated_ts": 1797782976594,
+  "updated": "2026-12-20T20:00:03.317Z",
+  "updated_ts": 1797796803317,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,34 +14,20 @@
   "signals": {
     "15m": {
       "sell": [],
-      "buy": [
-        {
-          "sym": "ONDOUSDT",
-          "rsi": 17.3,
-          "price": 0.2018,
-          "vol": 7561399.15902,
-          "label": "BAJO"
-        },
-        {
-          "sym": "GENIUSUSDT",
-          "rsi": 19,
-          "price": 0.2059,
-          "vol": 2228775.14623,
-          "label": "BAJO"
-        }
-      ],
-      "scanned": 78
+      "buy": [],
+      "scanned": 79
     },
     "1h": {
-      "sell": [],
-      "buy": [
+      "sell": [
         {
-          "sym": "GENIUSUSDT",
-          "rsi": 19.2,
-          "price": 0.2059,
-          "vol": 2228775.14623,
-          "label": "BAJO"
-        },
+          "sym": "STRKUSDT",
+          "rsi": 82.7,
+          "price": 0.05508,
+          "vol": 28980370.4399477,
+          "label": "ALTO"
+        }
+      ],
+      "buy": [
         {
           "sym": "PNUTUSDT",
           "rsi": 20.5,
@@ -51,21 +37,21 @@
         },
         {
           "sym": "ONDOUSDT",
-          "rsi": 22.8,
-          "price": 0.2018,
-          "vol": 7561399.15902,
+          "rsi": 21,
+          "price": 0.1956,
+          "vol": 14168721.64985,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 78
+      "scanned": 79
     },
     "4h": {
       "sell": [
         {
           "sym": "MORPHOUSDT",
-          "rsi": 81,
-          "price": 1.75,
-          "vol": 2879337.02779,
+          "rsi": 80.9,
+          "price": 1.748,
+          "vol": 2326001.33398,
           "label": "ALTO"
         }
       ],
@@ -76,16 +62,9 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "EXTREMO"
-        },
-        {
-          "sym": "GENIUSUSDT",
-          "rsi": 23.7,
-          "price": 0.2059,
-          "vol": 2228775.14623,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 78
+      "scanned": 79
     }
   }
 }
