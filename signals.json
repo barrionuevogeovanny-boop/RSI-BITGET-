@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T05:42:52.602Z",
-  "updated_ts": 1797745372602,
+  "updated": "2026-12-20T11:12:11.071Z",
+  "updated_ts": 1797765131071,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,19 +14,26 @@
   "signals": {
     "15m": {
       "sell": [],
-      "buy": [],
-      "scanned": 77
-    },
-    "1h": {
-      "sell": [
+      "buy": [
         {
-          "sym": "EGLDUSDT",
-          "rsi": 81.9,
-          "price": 2.842,
-          "vol": 2511877.60931,
-          "label": "ALTO"
+          "sym": "XAUTUSDT",
+          "rsi": 22.8,
+          "price": 3637.09,
+          "vol": 2603811.202256,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "VIRTUALUSDT",
+          "rsi": 24.7,
+          "price": 0.3104,
+          "vol": 3128704.12704,
+          "label": "SOBREVENDIDO"
         }
       ],
+      "scanned": 72
+    },
+    "1h": {
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -36,30 +43,23 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 77
+      "scanned": 72
     },
     "4h": {
       "sell": [
         {
           "sym": "AEROUSDT",
-          "rsi": 84.7,
-          "price": 0.4147,
-          "vol": 3167337.82872,
-          "label": "ALTO"
+          "rsi": 87.2,
+          "price": 0.4214,
+          "vol": 3244880.56598,
+          "label": "MUY ALTO"
         },
         {
-          "sym": "VETUSDT",
-          "rsi": 84.4,
-          "price": 0.004836,
-          "vol": 3426766.9886886,
-          "label": "ALTO"
-        },
-        {
-          "sym": "EGLDUSDT",
-          "rsi": 82.3,
-          "price": 2.842,
-          "vol": 2511877.60931,
-          "label": "ALTO"
+          "sym": "MORPHOUSDT",
+          "rsi": 85.7,
+          "price": 1.774,
+          "vol": 3458111.47776,
+          "label": "MUY ALTO"
         }
       ],
       "buy": [
@@ -71,7 +71,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 77
+      "scanned": 72
     }
   }
 }
