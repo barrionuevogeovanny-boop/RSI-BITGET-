@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T11:12:11.071Z",
-  "updated_ts": 1797765131071,
+  "updated": "2026-12-20T16:09:36.594Z",
+  "updated_ts": 1797782976594,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -16,50 +16,57 @@
       "sell": [],
       "buy": [
         {
-          "sym": "XAUTUSDT",
-          "rsi": 22.8,
-          "price": 3637.09,
-          "vol": 2603811.202256,
-          "label": "SOBREVENDIDO"
+          "sym": "ONDOUSDT",
+          "rsi": 17.3,
+          "price": 0.2018,
+          "vol": 7561399.15902,
+          "label": "BAJO"
         },
         {
-          "sym": "VIRTUALUSDT",
-          "rsi": 24.7,
-          "price": 0.3104,
-          "vol": 3128704.12704,
-          "label": "SOBREVENDIDO"
+          "sym": "GENIUSUSDT",
+          "rsi": 19,
+          "price": 0.2059,
+          "vol": 2228775.14623,
+          "label": "BAJO"
         }
       ],
-      "scanned": 72
+      "scanned": 78
     },
     "1h": {
       "sell": [],
       "buy": [
+        {
+          "sym": "GENIUSUSDT",
+          "rsi": 19.2,
+          "price": 0.2059,
+          "vol": 2228775.14623,
+          "label": "BAJO"
+        },
         {
           "sym": "PNUTUSDT",
           "rsi": 20.5,
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "ONDOUSDT",
+          "rsi": 22.8,
+          "price": 0.2018,
+          "vol": 7561399.15902,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 72
+      "scanned": 78
     },
     "4h": {
       "sell": [
         {
-          "sym": "AEROUSDT",
-          "rsi": 87.2,
-          "price": 0.4214,
-          "vol": 3244880.56598,
-          "label": "MUY ALTO"
-        },
-        {
           "sym": "MORPHOUSDT",
-          "rsi": 85.7,
-          "price": 1.774,
-          "vol": 3458111.47776,
-          "label": "MUY ALTO"
+          "rsi": 81,
+          "price": 1.75,
+          "vol": 2879337.02779,
+          "label": "ALTO"
         }
       ],
       "buy": [
@@ -69,9 +76,16 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "EXTREMO"
+        },
+        {
+          "sym": "GENIUSUSDT",
+          "rsi": 23.7,
+          "price": 0.2059,
+          "vol": 2228775.14623,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 72
+      "scanned": 78
     }
   }
 }
