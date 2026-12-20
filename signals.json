@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T20:00:03.317Z",
-  "updated_ts": 1797796803317,
+  "updated": "2026-12-20T23:19:50.447Z",
+  "updated_ts": 1797808790447,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,18 +15,10 @@
     "15m": {
       "sell": [],
       "buy": [],
-      "scanned": 79
+      "scanned": 83
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "STRKUSDT",
-          "rsi": 82.7,
-          "price": 0.05508,
-          "vol": 28980370.4399477,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -38,23 +30,15 @@
         {
           "sym": "ONDOUSDT",
           "rsi": 21,
-          "price": 0.1956,
-          "vol": 14168721.64985,
+          "price": 0.19,
+          "vol": 19407250.71954,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 79
+      "scanned": 83
     },
     "4h": {
-      "sell": [
-        {
-          "sym": "MORPHOUSDT",
-          "rsi": 80.9,
-          "price": 1.748,
-          "vol": 2326001.33398,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -64,7 +48,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 79
+      "scanned": 83
     }
   }
 }
