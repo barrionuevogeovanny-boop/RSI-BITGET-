@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T22:02:04.030Z",
-  "updated_ts": 1797717724030,
+  "updated": "2026-12-20T00:46:41.858Z",
+  "updated_ts": 1797727601858,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,18 +15,10 @@
     "15m": {
       "sell": [],
       "buy": [],
-      "scanned": 86
+      "scanned": 81
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "ENAUSDT",
-          "rsi": 80.1,
-          "price": 0.1373,
-          "vol": 40548551.806321,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -37,35 +29,42 @@
         },
         {
           "sym": "WOOUSDT",
-          "rsi": 22.1,
-          "price": 0.00909,
-          "vol": 5497605.121068,
+          "rsi": 21.9,
+          "price": 0.00899,
+          "vol": 5865189.083545,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 86
+      "scanned": 81
     },
     "4h": {
       "sell": [
         {
           "sym": "AEROUSDT",
-          "rsi": 85.4,
-          "price": 0.4125,
-          "vol": 3163214.77655,
+          "rsi": 86.5,
+          "price": 0.4167,
+          "vol": 3177642.64638,
           "label": "MUY ALTO"
         },
         {
-          "sym": "ENAUSDT",
-          "rsi": 82.9,
-          "price": 0.1373,
-          "vol": 40548551.806321,
+          "sym": "MORPHOUSDT",
+          "rsi": 83.6,
+          "price": 1.733,
+          "vol": 4224400.22495,
           "label": "ALTO"
         },
         {
-          "sym": "MORPHOUSDT",
-          "rsi": 80.8,
-          "price": 1.713,
-          "vol": 4116723.13336,
+          "sym": "VETUSDT",
+          "rsi": 81.1,
+          "price": 0.004641,
+          "vol": 2059112.2846775,
+          "label": "ALTO"
+        },
+        {
+          "sym": "ENAUSDT",
+          "rsi": 81,
+          "price": 0.1338,
+          "vol": 46607422.495078,
           "label": "ALTO"
         }
       ],
@@ -78,7 +77,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 86
+      "scanned": 81
     }
   }
 }
