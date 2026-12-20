@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T00:46:41.858Z",
-  "updated_ts": 1797727601858,
+  "updated": "2026-12-20T05:42:52.602Z",
+  "updated_ts": 1797745372602,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,10 +15,18 @@
     "15m": {
       "sell": [],
       "buy": [],
-      "scanned": 81
+      "scanned": 77
     },
     "1h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "EGLDUSDT",
+          "rsi": 81.9,
+          "price": 2.842,
+          "vol": 2511877.60931,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -26,45 +34,31 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "WOOUSDT",
-          "rsi": 21.9,
-          "price": 0.00899,
-          "vol": 5865189.083545,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 81
+      "scanned": 77
     },
     "4h": {
       "sell": [
         {
           "sym": "AEROUSDT",
-          "rsi": 86.5,
-          "price": 0.4167,
-          "vol": 3177642.64638,
-          "label": "MUY ALTO"
-        },
-        {
-          "sym": "MORPHOUSDT",
-          "rsi": 83.6,
-          "price": 1.733,
-          "vol": 4224400.22495,
+          "rsi": 84.7,
+          "price": 0.4147,
+          "vol": 3167337.82872,
           "label": "ALTO"
         },
         {
           "sym": "VETUSDT",
-          "rsi": 81.1,
-          "price": 0.004641,
-          "vol": 2059112.2846775,
+          "rsi": 84.4,
+          "price": 0.004836,
+          "vol": 3426766.9886886,
           "label": "ALTO"
         },
         {
-          "sym": "ENAUSDT",
-          "rsi": 81,
-          "price": 0.1338,
-          "vol": 46607422.495078,
+          "sym": "EGLDUSDT",
+          "rsi": 82.3,
+          "price": 2.842,
+          "vol": 2511877.60931,
           "label": "ALTO"
         }
       ],
@@ -77,7 +71,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 81
+      "scanned": 77
     }
   }
 }
