@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T02:21:47.407Z",
-  "updated_ts": 1797819707407,
+  "updated": "2026-12-21T09:15:31.537Z",
+  "updated_ts": 1797844531537,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,9 +13,32 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
-      "buy": [],
-      "scanned": 83
+      "sell": [
+        {
+          "sym": "MMTUSDT",
+          "rsi": 80.5,
+          "price": 0.1502,
+          "vol": 9421581.6055,
+          "label": "ALTO"
+        }
+      ],
+      "buy": [
+        {
+          "sym": "EGLDUSDT",
+          "rsi": 20.9,
+          "price": 2.54,
+          "vol": 2754360.18012,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "ADAUSDT",
+          "rsi": 24.8,
+          "price": 0.1283,
+          "vol": 11364395.03483,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 88
     },
     "1h": {
       "sell": [],
@@ -26,16 +49,9 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "DODOUSDT",
-          "rsi": 21.4,
-          "price": 0.03728,
-          "vol": 10379635.493881,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 83
+      "scanned": 88
     },
     "4h": {
       "sell": [],
@@ -48,7 +64,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 83
+      "scanned": 88
     }
   }
 }
