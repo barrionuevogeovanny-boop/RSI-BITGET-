@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T09:15:31.537Z",
-  "updated_ts": 1797844531537,
+  "updated": "2026-12-21T19:08:11.598Z",
+  "updated_ts": 1797880091598,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,48 +13,62 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "MMTUSDT",
-          "rsi": 80.5,
-          "price": 0.1502,
-          "vol": 9421581.6055,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
-          "sym": "EGLDUSDT",
-          "rsi": 20.9,
-          "price": 2.54,
-          "vol": 2754360.18012,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "ADAUSDT",
-          "rsi": 24.8,
-          "price": 0.1283,
-          "vol": 11364395.03483,
+          "sym": "PUMPUSDT",
+          "rsi": 24,
+          "price": 0.002612,
+          "vol": 6475408.894878,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 88
+      "scanned": 97
     },
     "1h": {
       "sell": [],
       "buy": [
+        {
+          "sym": "ONDOUSDT",
+          "rsi": 19.4,
+          "price": 0.1566,
+          "vol": 33865399.5982,
+          "label": "BAJO"
+        },
         {
           "sym": "PNUTUSDT",
           "rsi": 20.5,
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "HBARUSDT",
+          "rsi": 22.5,
+          "price": 0.04481,
+          "vol": 3048320.73875,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "PUMPUSDT",
+          "rsi": 23.5,
+          "price": 0.002612,
+          "vol": 6475408.894878,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 88
+      "scanned": 97
     },
     "4h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "HOMEUSDT",
+          "rsi": 91.8,
+          "price": 0.00708,
+          "vol": 48597635.74623,
+          "label": "EXTREMO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -62,9 +76,16 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "EXTREMO"
+        },
+        {
+          "sym": "ONDOUSDT",
+          "rsi": 16,
+          "price": 0.1566,
+          "vol": 33865399.5982,
+          "label": "BAJO"
         }
       ],
-      "scanned": 88
+      "scanned": 97
     }
   }
 }
