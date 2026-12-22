@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T01:20:31.103Z",
-  "updated_ts": 1797902431103,
+  "updated": "2026-12-22T07:38:24.744Z",
+  "updated_ts": 1797925104744,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,44 +13,43 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "BCHUSDT",
-          "rsi": 80.2,
-          "price": 179.2,
-          "vol": 6379967.6182,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
-          "sym": "FDUSDUSDT",
-          "rsi": 17.8,
-          "price": 0.9976,
-          "vol": 6737892.9539,
+          "sym": "NVDABUSDT",
+          "rsi": 18.3,
+          "price": 134.55,
+          "vol": 36445954.16005,
           "label": "BAJO"
         },
         {
-          "sym": "FRAXUSDT",
-          "rsi": 24.2,
-          "price": 0.3375,
-          "vol": 13189396.11369,
+          "sym": "SOXLBUSDT",
+          "rsi": 22.4,
+          "price": 39.64,
+          "vol": 41264686.6041,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 94
+      "scanned": 90
     },
     "1h": {
       "sell": [
         {
-          "sym": "币安人生USDT",
-          "rsi": 83.1,
-          "price": 0.5303,
-          "vol": 3291868.51202,
-          "label": "ALTO"
+          "sym": "BMTUSDT",
+          "rsi": 87.1,
+          "price": 0.01636,
+          "vol": 4606670.70752,
+          "label": "MUY ALTO"
         }
       ],
       "buy": [
+        {
+          "sym": "NEARUSDT",
+          "rsi": 18.8,
+          "price": 2.088,
+          "vol": 18916999.1465,
+          "label": "BAJO"
+        },
         {
           "sym": "PNUTUSDT",
           "rsi": 20.5,
@@ -59,24 +58,39 @@
           "label": "SOBREVENDIDO"
         },
         {
-          "sym": "ZECUSDT",
-          "rsi": 20.9,
-          "price": 607.8,
-          "vol": 50015786.25877,
+          "sym": "XPLUSDT",
+          "rsi": 22.9,
+          "price": 0.02238,
+          "vol": 3489527.824013,
           "label": "SOBREVENDIDO"
         },
         {
-          "sym": "NEARUSDT",
+          "sym": "ARBUSDT",
+          "rsi": 23.5,
+          "price": 0.1007,
+          "vol": 4247243.50925,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "NVDABUSDT",
           "rsi": 24.9,
-          "price": 2.159,
-          "vol": 17186145.9661,
+          "price": 134.55,
+          "vol": 36445954.16005,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 94
+      "scanned": 90
     },
     "4h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "HOMEUSDT",
+          "rsi": 82.7,
+          "price": 0.00713,
+          "vol": 63358857.71425,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -87,13 +101,13 @@
         },
         {
           "sym": "ONDOUSDT",
-          "rsi": 22.9,
-          "price": 0.1546,
-          "vol": 30838824.06731,
+          "rsi": 20.4,
+          "price": 0.152,
+          "vol": 34057267.13137,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 94
+      "scanned": 90
     }
   }
 }
