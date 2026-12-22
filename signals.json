@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T15:17:17.531Z",
-  "updated_ts": 1797952637531,
+  "updated": "2026-12-22T20:53:23.505Z",
+  "updated_ts": 1797972803505,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,44 +13,94 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "ZECUSDT",
+          "rsi": 90.8,
+          "price": 730.5,
+          "vol": 159026575.30833,
+          "label": "EXTREMO"
+        },
+        {
+          "sym": "DOGEUSDT",
+          "rsi": 85,
+          "price": 0.05027,
+          "vol": 19532747.84377,
+          "label": "ALTO"
+        },
+        {
+          "sym": "FILUSDT",
+          "rsi": 83.2,
+          "price": 0.4547,
+          "vol": 3405437.452754,
+          "label": "ALTO"
+        },
+        {
+          "sym": "DASHUSDT",
+          "rsi": 83.1,
+          "price": 29.11,
+          "vol": 2047560.23781,
+          "label": "ALTO"
+        },
+        {
+          "sym": "BNBUSDT",
+          "rsi": 82.5,
+          "price": 455.8,
+          "vol": 40100219.6705,
+          "label": "ALTO"
+        },
+        {
+          "sym": "BTCUSDT",
+          "rsi": 82,
+          "price": 47010.01,
+          "vol": 1124514129.152016,
+          "label": "ALTO"
+        },
+        {
+          "sym": "XRPUSDT",
+          "rsi": 82,
+          "price": 0.7673,
+          "vol": 71995883.49777,
+          "label": "ALTO"
+        },
+        {
+          "sym": "SOLUSDT",
+          "rsi": 81.1,
+          "price": 59.73,
+          "vol": 175344917.5714,
+          "label": "ALTO"
+        },
+        {
+          "sym": "QNTUSDT",
+          "rsi": 81,
+          "price": 120.87,
+          "vol": 3387947.16291,
+          "label": "ALTO"
+        }
+      ],
       "buy": [],
-      "scanned": 87
+      "scanned": 93
     },
     "1h": {
       "sell": [
         {
-          "sym": "SOXSBUSDT",
-          "rsi": 81,
-          "price": 38.95,
-          "vol": 11940197.6645,
+          "sym": "ZECUSDT",
+          "rsi": 80.6,
+          "price": 730.5,
+          "vol": 159026575.30833,
           "label": "ALTO"
         }
       ],
       "buy": [
-        {
-          "sym": "SOXLBUSDT",
-          "rsi": 19.5,
-          "price": 36.67,
-          "vol": 41259969.84974,
-          "label": "BAJO"
-        },
         {
           "sym": "PNUTUSDT",
           "rsi": 20.5,
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "POLUSDT",
-          "rsi": 23.7,
-          "price": 0.05381,
-          "vol": 2005423.708475,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 87
+      "scanned": 93
     },
     "4h": {
       "sell": [],
@@ -61,23 +111,9 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "EXTREMO"
-        },
-        {
-          "sym": "ONDOUSDT",
-          "rsi": 22.1,
-          "price": 0.1507,
-          "vol": 25272326.24549,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "POLUSDT",
-          "rsi": 22.7,
-          "price": 0.05381,
-          "vol": 2005423.708475,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 87
+      "scanned": 93
     }
   }
 }
