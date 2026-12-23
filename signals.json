@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T00:53:18.352Z",
-  "updated_ts": 1797987198352,
+  "updated": "2026-12-23T06:45:27.395Z",
+  "updated_ts": 1798008327395,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,10 +15,18 @@
     "15m": {
       "sell": [],
       "buy": [],
-      "scanned": 105
+      "scanned": 108
     },
     "1h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "TOWNSUSDT",
+          "rsi": 80.5,
+          "price": 0.000834,
+          "vol": 8712415.581308,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -28,10 +36,18 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 105
+      "scanned": 108
     },
     "4h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "TOWNSUSDT",
+          "rsi": 81.5,
+          "price": 0.000834,
+          "vol": 8712415.581308,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -39,9 +55,16 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "EXTREMO"
+        },
+        {
+          "sym": "UUSDT",
+          "rsi": 22.7,
+          "price": 0.99987,
+          "vol": 160555662.68543,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 105
+      "scanned": 108
     }
   }
 }
