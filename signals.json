@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T20:53:23.505Z",
-  "updated_ts": 1797972803505,
+  "updated": "2026-12-23T00:53:18.352Z",
+  "updated_ts": 1797987198352,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,84 +13,12 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "ZECUSDT",
-          "rsi": 90.8,
-          "price": 730.5,
-          "vol": 159026575.30833,
-          "label": "EXTREMO"
-        },
-        {
-          "sym": "DOGEUSDT",
-          "rsi": 85,
-          "price": 0.05027,
-          "vol": 19532747.84377,
-          "label": "ALTO"
-        },
-        {
-          "sym": "FILUSDT",
-          "rsi": 83.2,
-          "price": 0.4547,
-          "vol": 3405437.452754,
-          "label": "ALTO"
-        },
-        {
-          "sym": "DASHUSDT",
-          "rsi": 83.1,
-          "price": 29.11,
-          "vol": 2047560.23781,
-          "label": "ALTO"
-        },
-        {
-          "sym": "BNBUSDT",
-          "rsi": 82.5,
-          "price": 455.8,
-          "vol": 40100219.6705,
-          "label": "ALTO"
-        },
-        {
-          "sym": "BTCUSDT",
-          "rsi": 82,
-          "price": 47010.01,
-          "vol": 1124514129.152016,
-          "label": "ALTO"
-        },
-        {
-          "sym": "XRPUSDT",
-          "rsi": 82,
-          "price": 0.7673,
-          "vol": 71995883.49777,
-          "label": "ALTO"
-        },
-        {
-          "sym": "SOLUSDT",
-          "rsi": 81.1,
-          "price": 59.73,
-          "vol": 175344917.5714,
-          "label": "ALTO"
-        },
-        {
-          "sym": "QNTUSDT",
-          "rsi": 81,
-          "price": 120.87,
-          "vol": 3387947.16291,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [],
-      "scanned": 93
+      "scanned": 105
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "ZECUSDT",
-          "rsi": 80.6,
-          "price": 730.5,
-          "vol": 159026575.30833,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -100,7 +28,7 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 93
+      "scanned": 105
     },
     "4h": {
       "sell": [],
@@ -113,7 +41,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 93
+      "scanned": 105
     }
   }
 }
