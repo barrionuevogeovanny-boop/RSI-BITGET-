@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T06:45:27.395Z",
-  "updated_ts": 1798008327395,
+  "updated": "2026-12-23T14:25:14.916Z",
+  "updated_ts": 1798035914916,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,19 +14,26 @@
   "signals": {
     "15m": {
       "sell": [],
-      "buy": [],
-      "scanned": 108
-    },
-    "1h": {
-      "sell": [
+      "buy": [
         {
-          "sym": "TOWNSUSDT",
-          "rsi": 80.5,
-          "price": 0.000834,
-          "vol": 8712415.581308,
-          "label": "ALTO"
+          "sym": "CHZUSDT",
+          "rsi": 21.2,
+          "price": 0.00617,
+          "vol": 3732878.99571,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "FILUSDT",
+          "rsi": 23.9,
+          "price": 0.4347,
+          "vol": 3197703.145447,
+          "label": "SOBREVENDIDO"
         }
       ],
+      "scanned": 106
+    },
+    "1h": {
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -36,18 +43,10 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 108
+      "scanned": 106
     },
     "4h": {
-      "sell": [
-        {
-          "sym": "TOWNSUSDT",
-          "rsi": 81.5,
-          "price": 0.000834,
-          "vol": 8712415.581308,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -55,16 +54,9 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "EXTREMO"
-        },
-        {
-          "sym": "UUSDT",
-          "rsi": 22.7,
-          "price": 0.99987,
-          "vol": 160555662.68543,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 108
+      "scanned": 106
     }
   }
 }
