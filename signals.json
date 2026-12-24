@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T00:11:02.374Z",
-  "updated_ts": 1798071062374,
+  "updated": "2026-12-24T06:00:58.980Z",
+  "updated_ts": 1798092058980,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,9 +13,25 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
-      "buy": [],
-      "scanned": 91
+      "sell": [
+        {
+          "sym": "UUSDT",
+          "rsi": 80.3,
+          "price": 1.00106,
+          "vol": 74146926.1369,
+          "label": "ALTO"
+        }
+      ],
+      "buy": [
+        {
+          "sym": "USDSUSDT",
+          "rsi": 16.3,
+          "price": 1.0006,
+          "vol": 5452101.9396,
+          "label": "BAJO"
+        }
+      ],
+      "scanned": 85
     },
     "1h": {
       "sell": [],
@@ -28,7 +44,7 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 91
+      "scanned": 85
     },
     "4h": {
       "sell": [],
@@ -41,7 +57,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 91
+      "scanned": 85
     }
   }
 }
