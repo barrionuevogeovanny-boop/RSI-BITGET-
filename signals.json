@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T06:00:58.980Z",
-  "updated_ts": 1798092058980,
+  "updated": "2026-12-24T13:39:57.182Z",
+  "updated_ts": 1798119597182,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,26 +15,26 @@
     "15m": {
       "sell": [
         {
-          "sym": "UUSDT",
-          "rsi": 80.3,
-          "price": 1.00106,
-          "vol": 74146926.1369,
+          "sym": "BTCUSDT",
+          "rsi": 81.1,
+          "price": 48658.45,
+          "vol": 1043023941.8578784,
           "label": "ALTO"
         }
       ],
-      "buy": [
-        {
-          "sym": "USDSUSDT",
-          "rsi": 16.3,
-          "price": 1.0006,
-          "vol": 5452101.9396,
-          "label": "BAJO"
-        }
-      ],
-      "scanned": 85
+      "buy": [],
+      "scanned": 90
     },
     "1h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "ARPAUSDT",
+          "rsi": 92.2,
+          "price": 0.00811,
+          "vol": 3239391.359909,
+          "label": "EXTREMO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -44,10 +44,18 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 85
+      "scanned": 90
     },
     "4h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "ARPAUSDT",
+          "rsi": 81.4,
+          "price": 0.00811,
+          "vol": 3239391.359909,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -57,7 +65,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 85
+      "scanned": 90
     }
   }
 }
