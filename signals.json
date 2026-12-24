@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T19:40:05.380Z",
-  "updated_ts": 1798141205380,
+  "updated": "2026-12-24T23:46:45.388Z",
+  "updated_ts": 1798156005388,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,43 +14,7 @@
   "signals": {
     "15m": {
       "sell": [],
-      "buy": [
-        {
-          "sym": "DOTUSDT",
-          "rsi": 23.3,
-          "price": 0.551,
-          "vol": 2208313.49227,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "SKYUSDT",
-          "rsi": 23.6,
-          "price": 0.04271,
-          "vol": 5076711.35973,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "FILUSDT",
-          "rsi": 23.7,
-          "price": 0.4357,
-          "vol": 2598633.941204,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "ARBUSDT",
-          "rsi": 24.5,
-          "price": 0.1061,
-          "vol": 10839202.70742,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "RVNUSDT",
-          "rsi": 25,
-          "price": 0.000566,
-          "vol": 3258216.9517005,
-          "label": "SOBREVENDIDO"
-        }
-      ],
+      "buy": [],
       "scanned": 97
     },
     "1h": {
@@ -61,13 +25,6 @@
           "rsi": 20.5,
           "price": 0.0082,
           "vol": 6210593.14453,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "XUSDUSDT",
-          "rsi": 24.5,
-          "price": 1.0006,
-          "vol": 13994560.1731,
           "label": "SOBREVENDIDO"
         }
       ],
