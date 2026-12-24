@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T13:39:57.182Z",
-  "updated_ts": 1798119597182,
+  "updated": "2026-12-24T19:40:05.380Z",
+  "updated_ts": 1798141205380,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,28 +13,48 @@
   },
   "signals": {
     "15m": {
-      "sell": [
+      "sell": [],
+      "buy": [
         {
-          "sym": "BTCUSDT",
-          "rsi": 81.1,
-          "price": 48658.45,
-          "vol": 1043023941.8578784,
-          "label": "ALTO"
+          "sym": "DOTUSDT",
+          "rsi": 23.3,
+          "price": 0.551,
+          "vol": 2208313.49227,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "SKYUSDT",
+          "rsi": 23.6,
+          "price": 0.04271,
+          "vol": 5076711.35973,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "FILUSDT",
+          "rsi": 23.7,
+          "price": 0.4357,
+          "vol": 2598633.941204,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "ARBUSDT",
+          "rsi": 24.5,
+          "price": 0.1061,
+          "vol": 10839202.70742,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "RVNUSDT",
+          "rsi": 25,
+          "price": 0.000566,
+          "vol": 3258216.9517005,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "buy": [],
-      "scanned": 90
+      "scanned": 97
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "ARPAUSDT",
-          "rsi": 92.2,
-          "price": 0.00811,
-          "vol": 3239391.359909,
-          "label": "EXTREMO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -42,20 +62,19 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "XUSDUSDT",
+          "rsi": 24.5,
+          "price": 1.0006,
+          "vol": 13994560.1731,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 90
+      "scanned": 97
     },
     "4h": {
-      "sell": [
-        {
-          "sym": "ARPAUSDT",
-          "rsi": 81.4,
-          "price": 0.00811,
-          "vol": 3239391.359909,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -65,7 +84,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 90
+      "scanned": 97
     }
   }
 }
