@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T10:57:06.930Z",
-  "updated_ts": 1798196226930,
+  "updated": "2026-12-25T17:29:53.271Z",
+  "updated_ts": 1798219793271,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,20 +13,20 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "AAVEUSDT",
-          "rsi": 80.4,
-          "price": 98.85,
-          "vol": 6084504.59201,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [],
-      "scanned": 98
+      "scanned": 82
     },
     "1h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "CATIUSDT",
+          "rsi": 90.3,
+          "price": 0.06244,
+          "vol": 10662285.470966,
+          "label": "EXTREMO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -36,23 +36,16 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 98
+      "scanned": 82
     },
     "4h": {
       "sell": [
         {
           "sym": "CATIUSDT",
-          "rsi": 81.8,
-          "price": 0.04735,
-          "vol": 3219635.106579,
-          "label": "ALTO"
-        },
-        {
-          "sym": "POWRUSDT",
-          "rsi": 81.5,
-          "price": 0.0469,
-          "vol": 2006292.7839,
-          "label": "ALTO"
+          "rsi": 91.6,
+          "price": 0.06244,
+          "vol": 10662285.470966,
+          "label": "EXTREMO"
         }
       ],
       "buy": [
@@ -64,7 +57,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 98
+      "scanned": 82
     }
   }
 }
