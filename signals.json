@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T17:29:53.271Z",
-  "updated_ts": 1798219793271,
+  "updated": "2026-12-25T22:07:03.648Z",
+  "updated_ts": 1798236423648,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,18 +15,10 @@
     "15m": {
       "sell": [],
       "buy": [],
-      "scanned": 82
+      "scanned": 72
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "CATIUSDT",
-          "rsi": 90.3,
-          "price": 0.06244,
-          "vol": 10662285.470966,
-          "label": "EXTREMO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -36,18 +28,10 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 82
+      "scanned": 72
     },
     "4h": {
-      "sell": [
-        {
-          "sym": "CATIUSDT",
-          "rsi": 91.6,
-          "price": 0.06244,
-          "vol": 10662285.470966,
-          "label": "EXTREMO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -57,7 +41,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 82
+      "scanned": 72
     }
   }
 }
