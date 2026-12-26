@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T19:29:42.736Z",
-  "updated_ts": 1798313382736,
+  "updated": "2026-12-26T22:57:54.667Z",
+  "updated_ts": 1798325874667,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,20 +13,20 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "TAOUSDT",
-          "rsi": 85.3,
-          "price": 187.8,
-          "vol": 16149847.57982,
-          "label": "MUY ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [],
-      "scanned": 67
+      "scanned": 63
     },
     "1h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "PSGUSDT",
+          "rsi": 81.8,
+          "price": 0.286,
+          "vol": 2311030.52964,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -36,18 +36,10 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 67
+      "scanned": 63
     },
     "4h": {
-      "sell": [
-        {
-          "sym": "DYMUSDT",
-          "rsi": 82.4,
-          "price": 0.00989,
-          "vol": 4354107.002895,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -57,7 +49,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 67
+      "scanned": 63
     }
   }
 }
