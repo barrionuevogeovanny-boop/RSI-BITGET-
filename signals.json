@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T15:20:21.838Z",
-  "updated_ts": 1798298421838,
+  "updated": "2026-12-26T19:29:42.736Z",
+  "updated_ts": 1798313382736,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,7 +13,15 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "TAOUSDT",
+          "rsi": 85.3,
+          "price": 187.8,
+          "vol": 16149847.57982,
+          "label": "MUY ALTO"
+        }
+      ],
       "buy": [],
       "scanned": 67
     },
@@ -31,7 +39,15 @@
       "scanned": 67
     },
     "4h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "DYMUSDT",
+          "rsi": 82.4,
+          "price": 0.00989,
+          "vol": 4354107.002895,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
