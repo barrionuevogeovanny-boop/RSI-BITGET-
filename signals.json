@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T22:57:54.667Z",
-  "updated_ts": 1798325874667,
+  "updated": "2026-12-27T02:20:07.229Z",
+  "updated_ts": 1798338007229,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,18 +13,48 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
-      "buy": [],
-      "scanned": 63
+      "sell": [
+        {
+          "sym": "BIGTIMEUSDT",
+          "rsi": 98.9,
+          "price": 0.00742,
+          "vol": 3266326.47866,
+          "label": "EXTREMO"
+        },
+        {
+          "sym": "SAHARAUSDT",
+          "rsi": 80,
+          "price": 0.00463,
+          "vol": 7047076.06906,
+          "label": "ALTO"
+        }
+      ],
+      "buy": [
+        {
+          "sym": "PEPEUSDT",
+          "rsi": 17.5,
+          "price": 0.00000376,
+          "vol": 7056644.98343974,
+          "label": "BAJO"
+        },
+        {
+          "sym": "2ZUSDT",
+          "rsi": 20.3,
+          "price": 0.01264,
+          "vol": 2964320.34207,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 67
     },
     "1h": {
       "sell": [
         {
-          "sym": "PSGUSDT",
-          "rsi": 81.8,
-          "price": 0.286,
-          "vol": 2311030.52964,
-          "label": "ALTO"
+          "sym": "BIGTIMEUSDT",
+          "rsi": 95.8,
+          "price": 0.00742,
+          "vol": 3266326.47866,
+          "label": "EXTREMO"
         }
       ],
       "buy": [
@@ -34,12 +64,41 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "PEPEUSDT",
+          "rsi": 24,
+          "price": 0.00000376,
+          "vol": 7056644.98343974,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "EDENUSDT",
+          "rsi": 24.1,
+          "price": 0.05038,
+          "vol": 2161977.892092,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 63
+      "scanned": 67
     },
     "4h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "BIGTIMEUSDT",
+          "rsi": 93.2,
+          "price": 0.00742,
+          "vol": 3266326.47866,
+          "label": "EXTREMO"
+        },
+        {
+          "sym": "SAHARAUSDT",
+          "rsi": 85.5,
+          "price": 0.00463,
+          "vol": 7047076.06906,
+          "label": "MUY ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -49,7 +108,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 63
+      "scanned": 67
     }
   }
 }
