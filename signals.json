@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T15:59:43.782Z",
-  "updated_ts": 1798387183782,
+  "updated": "2026-12-27T20:30:35.668Z",
+  "updated_ts": 1798403435668,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -31,7 +31,15 @@
       "scanned": 60
     },
     "4h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "THEUSDT",
+          "rsi": 81,
+          "price": 0.0238,
+          "vol": 4017741.91015,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
