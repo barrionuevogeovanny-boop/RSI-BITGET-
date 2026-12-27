@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T02:20:07.229Z",
-  "updated_ts": 1798338007229,
+  "updated": "2026-12-27T09:00:47.969Z",
+  "updated_ts": 1798362047969,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,50 +13,12 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "BIGTIMEUSDT",
-          "rsi": 98.9,
-          "price": 0.00742,
-          "vol": 3266326.47866,
-          "label": "EXTREMO"
-        },
-        {
-          "sym": "SAHARAUSDT",
-          "rsi": 80,
-          "price": 0.00463,
-          "vol": 7047076.06906,
-          "label": "ALTO"
-        }
-      ],
-      "buy": [
-        {
-          "sym": "PEPEUSDT",
-          "rsi": 17.5,
-          "price": 0.00000376,
-          "vol": 7056644.98343974,
-          "label": "BAJO"
-        },
-        {
-          "sym": "2ZUSDT",
-          "rsi": 20.3,
-          "price": 0.01264,
-          "vol": 2964320.34207,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 67
+      "sell": [],
+      "buy": [],
+      "scanned": 65
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "BIGTIMEUSDT",
-          "rsi": 95.8,
-          "price": 0.00742,
-          "vol": 3266326.47866,
-          "label": "EXTREMO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -64,38 +26,17 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "PEPEUSDT",
-          "rsi": 24,
-          "price": 0.00000376,
-          "vol": 7056644.98343974,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "EDENUSDT",
-          "rsi": 24.1,
-          "price": 0.05038,
-          "vol": 2161977.892092,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 67
+      "scanned": 65
     },
     "4h": {
       "sell": [
         {
-          "sym": "BIGTIMEUSDT",
-          "rsi": 93.2,
-          "price": 0.00742,
-          "vol": 3266326.47866,
-          "label": "EXTREMO"
-        },
-        {
           "sym": "SAHARAUSDT",
-          "rsi": 85.5,
+          "rsi": 86.2,
           "price": 0.00463,
-          "vol": 7047076.06906,
+          "vol": 9983142.89894,
           "label": "MUY ALTO"
         }
       ],
@@ -108,7 +49,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 67
+      "scanned": 65
     }
   }
 }
