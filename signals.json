@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T06:22:12.608Z",
-  "updated_ts": 1798438932608,
+  "updated": "2026-12-28T17:00:13.217Z",
+  "updated_ts": 1798477213217,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,28 +13,36 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
-      "buy": [
+      "sell": [
         {
-          "sym": "SNDKBUSDT",
-          "rsi": 20.4,
-          "price": 84.66,
-          "vol": 2799170.0544,
-          "label": "SOBREVENDIDO"
+          "sym": "FRAXUSDT",
+          "rsi": 95.4,
+          "price": 0.5406,
+          "vol": 4039859.20475,
+          "label": "EXTREMO"
         }
       ],
-      "scanned": 74
+      "buy": [],
+      "scanned": 93
     },
     "1h": {
-      "sell": [],
-      "buy": [
+      "sell": [
         {
-          "sym": "FFUSDT",
-          "rsi": 15.4,
-          "price": 0.03376,
-          "vol": 3993971.284953,
-          "label": "BAJO"
+          "sym": "FRAXUSDT",
+          "rsi": 91.6,
+          "price": 0.5406,
+          "vol": 4039859.20475,
+          "label": "EXTREMO"
         },
+        {
+          "sym": "HOMEUSDT",
+          "rsi": 87.9,
+          "price": 0.01255,
+          "vol": 34381587.23101,
+          "label": "MUY ALTO"
+        }
+      ],
+      "buy": [
         {
           "sym": "PNUTUSDT",
           "rsi": 20.5,
@@ -43,59 +51,60 @@
           "label": "SOBREVENDIDO"
         },
         {
-          "sym": "ARBUSDT",
-          "rsi": 21.6,
-          "price": 0.0981,
-          "vol": 4405400.07177,
+          "sym": "FFUSDT",
+          "rsi": 21.3,
+          "price": 0.03174,
+          "vol": 6169261.521228,
           "label": "SOBREVENDIDO"
         },
         {
-          "sym": "MSTRBUSDT",
-          "rsi": 21.8,
-          "price": 63.07,
-          "vol": 3429709.99869,
+          "sym": "XRPUSDT",
+          "rsi": 22.7,
+          "price": 0.7617,
+          "vol": 74517148.92637,
           "label": "SOBREVENDIDO"
         },
         {
-          "sym": "DASHUSDT",
-          "rsi": 21.9,
-          "price": 28.76,
-          "vol": 2091538.26038,
+          "sym": "XLMUSDT",
+          "rsi": 24.5,
+          "price": 0.1094,
+          "vol": 4700489.6439,
           "label": "SOBREVENDIDO"
         },
         {
-          "sym": "CRCLBUSDT",
-          "rsi": 22.2,
-          "price": 46.11,
-          "vol": 2556641.8374,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "SNDKBUSDT",
-          "rsi": 23.4,
-          "price": 84.66,
-          "vol": 2799170.0544,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "ZROUSDT",
-          "rsi": 24.7,
-          "price": 0.561,
-          "vol": 6168846.48077,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "FETUSDT",
-          "rsi": 24.7,
-          "price": 0.0751,
-          "vol": 2777660.67128,
+          "sym": "LTCUSDT",
+          "rsi": 24.9,
+          "price": 39.75,
+          "vol": 14198698.59555,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 74
+      "scanned": 93
     },
     "4h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "FRAXUSDT",
+          "rsi": 87.2,
+          "price": 0.5406,
+          "vol": 4039859.20475,
+          "label": "MUY ALTO"
+        },
+        {
+          "sym": "BANKUSDT",
+          "rsi": 81.6,
+          "price": 0.0181,
+          "vol": 8296089.33325,
+          "label": "ALTO"
+        },
+        {
+          "sym": "HOMEUSDT",
+          "rsi": 81.1,
+          "price": 0.01255,
+          "vol": 34381587.23101,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -106,13 +115,13 @@
         },
         {
           "sym": "FFUSDT",
-          "rsi": 18.3,
-          "price": 0.03376,
-          "vol": 3993971.284953,
+          "rsi": 16.1,
+          "price": 0.03174,
+          "vol": 6169261.521228,
           "label": "BAJO"
         }
       ],
-      "scanned": 74
+      "scanned": 93
     }
   }
 }
