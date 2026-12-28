@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T20:30:35.668Z",
-  "updated_ts": 1798403435668,
+  "updated": "2026-12-28T00:10:13.835Z",
+  "updated_ts": 1798416613835,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -14,12 +14,27 @@
   "signals": {
     "15m": {
       "sell": [],
-      "buy": [],
-      "scanned": 60
+      "buy": [
+        {
+          "sym": "XAUTUSDT",
+          "rsi": 16,
+          "price": 3605.98,
+          "vol": 2725796.917913,
+          "label": "BAJO"
+        }
+      ],
+      "scanned": 68
     },
     "1h": {
       "sell": [],
       "buy": [
+        {
+          "sym": "FFUSDT",
+          "rsi": 16.7,
+          "price": 0.03661,
+          "vol": 2154860.198274,
+          "label": "BAJO"
+        },
         {
           "sym": "PNUTUSDT",
           "rsi": 20.5,
@@ -28,18 +43,10 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 60
+      "scanned": 68
     },
     "4h": {
-      "sell": [
-        {
-          "sym": "THEUSDT",
-          "rsi": 81,
-          "price": 0.0238,
-          "vol": 4017741.91015,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -47,9 +54,16 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "EXTREMO"
+        },
+        {
+          "sym": "FFUSDT",
+          "rsi": 24,
+          "price": 0.03661,
+          "vol": 2154860.198274,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 60
+      "scanned": 68
     }
   }
 }
