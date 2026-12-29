@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T17:00:13.217Z",
-  "updated_ts": 1798477213217,
+  "updated": "2026-12-29T00:56:12.327Z",
+  "updated_ts": 1798505772327,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,33 +15,25 @@
     "15m": {
       "sell": [
         {
-          "sym": "FRAXUSDT",
-          "rsi": 95.4,
-          "price": 0.5406,
-          "vol": 4039859.20475,
-          "label": "EXTREMO"
+          "sym": "SAHARAUSDT",
+          "rsi": 85.1,
+          "price": 0.00463,
+          "vol": 3394370.6935,
+          "label": "MUY ALTO"
+        },
+        {
+          "sym": "HYPERUSDT",
+          "rsi": 83.2,
+          "price": 0.0375,
+          "vol": 3079655.49579,
+          "label": "ALTO"
         }
       ],
       "buy": [],
-      "scanned": 93
+      "scanned": 96
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "FRAXUSDT",
-          "rsi": 91.6,
-          "price": 0.5406,
-          "vol": 4039859.20475,
-          "label": "EXTREMO"
-        },
-        {
-          "sym": "HOMEUSDT",
-          "rsi": 87.9,
-          "price": 0.01255,
-          "vol": 34381587.23101,
-          "label": "MUY ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -49,59 +41,24 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "FFUSDT",
-          "rsi": 21.3,
-          "price": 0.03174,
-          "vol": 6169261.521228,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "XRPUSDT",
-          "rsi": 22.7,
-          "price": 0.7617,
-          "vol": 74517148.92637,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "XLMUSDT",
-          "rsi": 24.5,
-          "price": 0.1094,
-          "vol": 4700489.6439,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "LTCUSDT",
-          "rsi": 24.9,
-          "price": 39.75,
-          "vol": 14198698.59555,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 93
+      "scanned": 96
     },
     "4h": {
       "sell": [
         {
-          "sym": "FRAXUSDT",
-          "rsi": 87.2,
-          "price": 0.5406,
-          "vol": 4039859.20475,
-          "label": "MUY ALTO"
-        },
-        {
           "sym": "BANKUSDT",
-          "rsi": 81.6,
-          "price": 0.0181,
-          "vol": 8296089.33325,
+          "rsi": 81.7,
+          "price": 0.0182,
+          "vol": 13494858.95243,
           "label": "ALTO"
         },
         {
           "sym": "HOMEUSDT",
-          "rsi": 81.1,
-          "price": 0.01255,
-          "vol": 34381587.23101,
+          "rsi": 81.3,
+          "price": 0.01392,
+          "vol": 65443501.34307,
           "label": "ALTO"
         }
       ],
@@ -115,13 +72,20 @@
         },
         {
           "sym": "FFUSDT",
-          "rsi": 16.1,
-          "price": 0.03174,
-          "vol": 6169261.521228,
-          "label": "BAJO"
+          "rsi": 14.7,
+          "price": 0.0308,
+          "vol": 5841459.907997,
+          "label": "MUY BAJO"
+        },
+        {
+          "sym": "EDENUSDT",
+          "rsi": 24.3,
+          "price": 0.04512,
+          "vol": 2791136.77172,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 93
+      "scanned": 96
     }
   }
 }
