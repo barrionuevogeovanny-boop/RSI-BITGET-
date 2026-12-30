@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T02:40:42.613Z",
-  "updated_ts": 1798598442613,
+  "updated": "2026-12-30T09:53:54.818Z",
+  "updated_ts": 1798624434818,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,27 +13,49 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "REDUSDT",
+          "rsi": 97.3,
+          "price": 0.1387,
+          "vol": 6509714.802083,
+          "label": "EXTREMO"
+        }
+      ],
       "buy": [],
-      "scanned": 91
+      "scanned": 94
     },
     "1h": {
       "sell": [
         {
+          "sym": "REDUSDT",
+          "rsi": 97.3,
+          "price": 0.1387,
+          "vol": 6509714.802083,
+          "label": "EXTREMO"
+        },
+        {
           "sym": "JSTUSDT",
-          "rsi": 83.4,
-          "price": 0.18514,
-          "vol": 2562509.147415,
+          "rsi": 89.3,
+          "price": 0.19106,
+          "vol": 3565590.330155,
+          "label": "MUY ALTO"
+        },
+        {
+          "sym": "NIGHTUSDT",
+          "rsi": 84.3,
+          "price": 0.04523,
+          "vol": 2354101.60529,
           "label": "ALTO"
         }
       ],
       "buy": [
         {
           "sym": "FFUSDT",
-          "rsi": 14.8,
-          "price": 0.02478,
-          "vol": 7639106.572483,
-          "label": "MUY BAJO"
+          "rsi": 16.5,
+          "price": 0.0239,
+          "vol": 7895031.581113,
+          "label": "BAJO"
         },
         {
           "sym": "PNUTUSDT",
@@ -43,23 +65,23 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 91
+      "scanned": 94
     },
     "4h": {
       "sell": [
         {
-          "sym": "JSTUSDT",
-          "rsi": 81.7,
-          "price": 0.18514,
-          "vol": 2562509.147415,
-          "label": "ALTO"
+          "sym": "REDUSDT",
+          "rsi": 91.5,
+          "price": 0.1387,
+          "vol": 6509714.802083,
+          "label": "EXTREMO"
         },
         {
-          "sym": "HOMEUSDT",
-          "rsi": 80,
-          "price": 0.01569,
-          "vol": 43096006.22842,
-          "label": "ALTO"
+          "sym": "JSTUSDT",
+          "rsi": 86.1,
+          "price": 0.19106,
+          "vol": 3565590.330155,
+          "label": "MUY ALTO"
         }
       ],
       "buy": [
@@ -72,13 +94,20 @@
         },
         {
           "sym": "FFUSDT",
-          "rsi": 8.8,
-          "price": 0.02478,
-          "vol": 7639106.572483,
+          "rsi": 8.3,
+          "price": 0.0239,
+          "vol": 7895031.581113,
           "label": "EXTREMO"
+        },
+        {
+          "sym": "EURUSDT",
+          "rsi": 22.5,
+          "price": 1.0615,
+          "vol": 3933415.23517,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 91
+      "scanned": 94
     }
   }
 }
