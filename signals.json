@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T17:23:36.779Z",
-  "updated_ts": 1798651416779,
+  "updated": "2026-12-30T22:50:56.699Z",
+  "updated_ts": 1798671056699,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,35 +13,20 @@
   },
   "signals": {
     "15m": {
+      "sell": [],
+      "buy": [],
+      "scanned": 110
+    },
+    "1h": {
       "sell": [
         {
-          "sym": "MAGICUSDT",
-          "rsi": 84.3,
-          "price": 0.0893,
-          "vol": 2227528.24685,
+          "sym": "ENJUSDT",
+          "rsi": 83.1,
+          "price": 0.02164,
+          "vol": 11156875.285264,
           "label": "ALTO"
         }
       ],
-      "buy": [
-        {
-          "sym": "CRCLBUSDT",
-          "rsi": 23,
-          "price": 43.53,
-          "vol": 5717487.4167,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "CKBUSDT",
-          "rsi": 23.8,
-          "price": 0.001144,
-          "vol": 2140391.765362,
-          "label": "SOBREVENDIDO"
-        }
-      ],
-      "scanned": 105
-    },
-    "1h": {
-      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -51,17 +36,39 @@
           "label": "SOBREVENDIDO"
         },
         {
-          "sym": "CRCLBUSDT",
-          "rsi": 24.5,
-          "price": 43.53,
-          "vol": 5717487.4167,
+          "sym": "KORUBUSDT",
+          "rsi": 22.8,
+          "price": 5.77,
+          "vol": 9718992.7381,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "MUBUSDT",
+          "rsi": 22.8,
+          "price": 697,
+          "vol": 2884369.69064,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 105
+      "scanned": 110
     },
     "4h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "ENJUSDT",
+          "rsi": 87.8,
+          "price": 0.02164,
+          "vol": 11156875.285264,
+          "label": "MUY ALTO"
+        },
+        {
+          "sym": "ZECUSDT",
+          "rsi": 81.6,
+          "price": 979.6,
+          "vol": 236621286.37024,
+          "label": "ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -72,13 +79,20 @@
         },
         {
           "sym": "FFUSDT",
-          "rsi": 12.8,
-          "price": 0.02446,
-          "vol": 6460718.212917,
+          "rsi": 12.4,
+          "price": 0.02303,
+          "vol": 6950999.874481,
           "label": "MUY BAJO"
+        },
+        {
+          "sym": "MUBUSDT",
+          "rsi": 23.8,
+          "price": 697,
+          "vol": 2884369.69064,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 105
+      "scanned": 110
     }
   }
 }
