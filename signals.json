@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T10:48:43.305Z",
-  "updated_ts": 1798714123305,
+  "updated": "2026-12-31T18:15:48.664Z",
+  "updated_ts": 1798740948664,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -16,78 +16,147 @@
       "sell": [],
       "buy": [
         {
-          "sym": "HOMEUSDT",
+          "sym": "AVNTUSDT",
+          "rsi": 16.7,
+          "price": 0.0395,
+          "vol": 3312874.84823,
+          "label": "BAJO"
+        },
+        {
+          "sym": "BMNRBUSDT",
+          "rsi": 16.7,
+          "price": 12.47,
+          "vol": 2015394.5586,
+          "label": "BAJO"
+        },
+        {
+          "sym": "MUBARAKUSDT",
+          "rsi": 17.2,
+          "price": 0.02584,
+          "vol": 2025930.208283,
+          "label": "BAJO"
+        },
+        {
+          "sym": "SKYUSDT",
+          "rsi": 20.8,
+          "price": 0.0424,
+          "vol": 2345456.11423,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "AEROUSDT",
+          "rsi": 21.8,
+          "price": 0.4022,
+          "vol": 5266639.72657,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "RUNEUSDT",
+          "rsi": 21.9,
+          "price": 0.464,
+          "vol": 2247489.6716,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "MSTRBUSDT",
+          "rsi": 22.1,
+          "price": 63.47,
+          "vol": 10440078.1131,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "OPUSDT",
+          "rsi": 22.7,
+          "price": 0.0618,
+          "vol": 2209098.076942,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "BTCUSDT",
+          "rsi": 22.8,
+          "price": 49132.46,
+          "vol": 1532708245.9055712,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "ANTBUSDT",
+          "rsi": 22.8,
+          "price": 142.43,
+          "vol": 12503228.00053,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "ETHUSDT",
+          "rsi": 22.9,
+          "price": 1583.35,
+          "vol": 566946855.152809,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "CRCLBUSDT",
+          "rsi": 23.8,
+          "price": 43.52,
+          "vol": 8838856.4654,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "WBTCUSDT",
           "rsi": 23.9,
-          "price": 0.0106,
-          "vol": 22665169.32847,
+          "price": 49183.23,
+          "vol": 2695067.689877,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "XPLUSDT",
+          "rsi": 24.1,
+          "price": 0.02412,
+          "vol": 4858732.506115,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "DASHUSDT",
+          "rsi": 24.2,
+          "price": 33.72,
+          "vol": 10124610.53655,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 115
+      "scanned": 112
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "ZENUSDT",
-          "rsi": 81.7,
-          "price": 4.001,
-          "vol": 4666502.41257,
-          "label": "ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
+        {
+          "sym": "ANTBUSDT",
+          "rsi": 17.3,
+          "price": 142.43,
+          "vol": 12503228.00053,
+          "label": "BAJO"
+        },
+        {
+          "sym": "AVNTUSDT",
+          "rsi": 18,
+          "price": 0.0395,
+          "vol": 3312874.84823,
+          "label": "BAJO"
+        },
         {
           "sym": "PNUTUSDT",
           "rsi": 20.5,
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "HOMEUSDT",
-          "rsi": 21.2,
-          "price": 0.0106,
-          "vol": 22665169.32847,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 115
+      "scanned": 112
     },
     "4h": {
       "sell": [
         {
-          "sym": "ZAMAUSDT",
-          "rsi": 88.5,
-          "price": 0.04233,
-          "vol": 12824696.57517,
-          "label": "MUY ALTO"
-        },
-        {
-          "sym": "ZECUSDT",
-          "rsi": 86.9,
-          "price": 1057.2,
-          "vol": 239222482.88369,
-          "label": "MUY ALTO"
-        },
-        {
-          "sym": "ENJUSDT",
-          "rsi": 84.6,
-          "price": 0.02246,
-          "vol": 22798414.086415,
-          "label": "ALTO"
-        },
-        {
-          "sym": "ZENUSDT",
-          "rsi": 83.8,
-          "price": 4.001,
-          "vol": 4666502.41257,
-          "label": "ALTO"
-        },
-        {
           "sym": "TURBOUSDT",
-          "rsi": 83.4,
-          "price": 0.000566,
-          "vol": 6170436.736884,
+          "rsi": 80.5,
+          "price": 0.00058,
+          "vol": 9589945.838247,
           "label": "ALTO"
         }
       ],
@@ -100,21 +169,28 @@
           "label": "EXTREMO"
         },
         {
-          "sym": "FFUSDT",
-          "rsi": 19.3,
-          "price": 0.02274,
-          "vol": 5428869.155698,
+          "sym": "MUBUSDT",
+          "rsi": 19.4,
+          "price": 679.25,
+          "vol": 2009431.79568,
           "label": "BAJO"
         },
         {
-          "sym": "MUBUSDT",
-          "rsi": 22.5,
-          "price": 688.99,
-          "vol": 3046655.33183,
+          "sym": "FFUSDT",
+          "rsi": 21.6,
+          "price": 0.02257,
+          "vol": 3966460.186371,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "EURUSDT",
+          "rsi": 21.7,
+          "price": 1.0552,
+          "vol": 6573420.43575,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 115
+      "scanned": 112
     }
   }
 }
