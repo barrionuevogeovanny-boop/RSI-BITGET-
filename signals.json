@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T12:36:55.466Z",
-  "updated_ts": 1798807015466,
+  "updated": "2027-01-01T20:28:06.272Z",
+  "updated_ts": 1798835286272,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,37 +15,31 @@
     "15m": {
       "sell": [
         {
-          "sym": "AEROUSDT",
-          "rsi": 86.9,
-          "price": 0.4125,
-          "vol": 2587210.84641,
+          "sym": "QNTUSDT",
+          "rsi": 87.9,
+          "price": 132.32,
+          "vol": 6584799.55894,
           "label": "MUY ALTO"
-        },
-        {
-          "sym": "TIAUSDT",
-          "rsi": 81.2,
-          "price": 0.2673,
-          "vol": 2783036.700139,
-          "label": "ALTO"
-        },
-        {
-          "sym": "HEMIUSDT",
-          "rsi": 81.1,
-          "price": 0.00255,
-          "vol": 2797573.385665,
-          "label": "ALTO"
         }
       ],
-      "buy": [],
-      "scanned": 89
+      "buy": [
+        {
+          "sym": "TRUMPUSDT",
+          "rsi": 24.5,
+          "price": 0.727,
+          "vol": 2882383.80664,
+          "label": "SOBREVENDIDO"
+        }
+      ],
+      "scanned": 73
     },
     "1h": {
       "sell": [
         {
-          "sym": "HEMIUSDT",
-          "rsi": 88,
-          "price": 0.00255,
-          "vol": 2797573.385665,
+          "sym": "QNTUSDT",
+          "rsi": 88.2,
+          "price": 132.32,
+          "vol": 6584799.55894,
           "label": "MUY ALTO"
         }
       ],
@@ -58,7 +52,7 @@
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 89
+      "scanned": 73
     },
     "4h": {
       "sell": [],
@@ -69,16 +63,9 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "EXTREMO"
-        },
-        {
-          "sym": "EURUSDT",
-          "rsi": 20.9,
-          "price": 1.0537,
-          "vol": 2513811.38031,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 89
+      "scanned": 73
     }
   }
 }
