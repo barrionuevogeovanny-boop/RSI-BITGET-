@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T04:02:36.598Z",
-  "updated_ts": 1798776156598,
+  "updated": "2027-01-01T12:36:55.466Z",
+  "updated_ts": 1798807015466,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,12 +13,42 @@
   },
   "signals": {
     "15m": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "AEROUSDT",
+          "rsi": 86.9,
+          "price": 0.4125,
+          "vol": 2587210.84641,
+          "label": "MUY ALTO"
+        },
+        {
+          "sym": "TIAUSDT",
+          "rsi": 81.2,
+          "price": 0.2673,
+          "vol": 2783036.700139,
+          "label": "ALTO"
+        },
+        {
+          "sym": "HEMIUSDT",
+          "rsi": 81.1,
+          "price": 0.00255,
+          "vol": 2797573.385665,
+          "label": "ALTO"
+        }
+      ],
       "buy": [],
-      "scanned": 98
+      "scanned": 89
     },
     "1h": {
-      "sell": [],
+      "sell": [
+        {
+          "sym": "HEMIUSDT",
+          "rsi": 88,
+          "price": 0.00255,
+          "vol": 2797573.385665,
+          "label": "MUY ALTO"
+        }
+      ],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -26,27 +56,12 @@
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "EURUSDT",
-          "rsi": 24.1,
-          "price": 1.0537,
-          "vol": 5977060.61423,
-          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 98
+      "scanned": 89
     },
     "4h": {
-      "sell": [
-        {
-          "sym": "C98USDT",
-          "rsi": 86.3,
-          "price": 0.00923,
-          "vol": 8474650.151166,
-          "label": "MUY ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
           "sym": "PNUTUSDT",
@@ -57,13 +72,13 @@
         },
         {
           "sym": "EURUSDT",
-          "rsi": 19.8,
+          "rsi": 20.9,
           "price": 1.0537,
-          "vol": 5977060.61423,
-          "label": "BAJO"
+          "vol": 2513811.38031,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 98
+      "scanned": 89
     }
   }
 }
