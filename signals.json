@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T23:41:46.104Z",
-  "updated_ts": 1798760506104,
+  "updated": "2027-01-01T04:02:36.598Z",
+  "updated_ts": 1798776156598,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -15,7 +15,7 @@
     "15m": {
       "sell": [],
       "buy": [],
-      "scanned": 103
+      "scanned": 98
     },
     "1h": {
       "sell": [],
@@ -29,22 +29,22 @@
         },
         {
           "sym": "EURUSDT",
-          "rsi": 24.2,
-          "price": 1.0541,
-          "vol": 6245990.97318,
+          "rsi": 24.1,
+          "price": 1.0537,
+          "vol": 5977060.61423,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 103
+      "scanned": 98
     },
     "4h": {
       "sell": [
         {
           "sym": "C98USDT",
-          "rsi": 80.5,
-          "price": 0.00826,
-          "vol": 5175088.159061,
-          "label": "ALTO"
+          "rsi": 86.3,
+          "price": 0.00923,
+          "vol": 8474650.151166,
+          "label": "MUY ALTO"
         }
       ],
       "buy": [
@@ -56,28 +56,14 @@
           "label": "EXTREMO"
         },
         {
-          "sym": "MUBUSDT",
-          "rsi": 19,
-          "price": 677.63,
-          "vol": 2013199.48102,
-          "label": "BAJO"
-        },
-        {
           "sym": "EURUSDT",
-          "rsi": 20.3,
-          "price": 1.0541,
-          "vol": 6245990.97318,
-          "label": "SOBREVENDIDO"
-        },
-        {
-          "sym": "FFUSDT",
-          "rsi": 23.3,
-          "price": 0.02276,
-          "vol": 3192124.929619,
-          "label": "SOBREVENDIDO"
+          "rsi": 19.8,
+          "price": 1.0537,
+          "vol": 5977060.61423,
+          "label": "BAJO"
         }
       ],
-      "scanned": 103
+      "scanned": 98
     }
   }
 }
