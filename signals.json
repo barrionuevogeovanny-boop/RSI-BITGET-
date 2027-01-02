@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T20:28:06.272Z",
-  "updated_ts": 1798835286272,
+  "updated": "2027-01-02T01:28:54.105Z",
+  "updated_ts": 1798853334105,
   "config": {
     "rsi_sell": 80,
     "rsi_buy": 25,
@@ -13,46 +13,149 @@
   },
   "signals": {
     "15m": {
-      "sell": [
-        {
-          "sym": "QNTUSDT",
-          "rsi": 87.9,
-          "price": 132.32,
-          "vol": 6584799.55894,
-          "label": "MUY ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
         {
-          "sym": "TRUMPUSDT",
-          "rsi": 24.5,
-          "price": 0.727,
-          "vol": 2882383.80664,
+          "sym": "FFUSDT",
+          "rsi": 17.9,
+          "price": 0.02132,
+          "vol": 3800410.298035,
+          "label": "BAJO"
+        },
+        {
+          "sym": "MINAUSDT",
+          "rsi": 20.3,
+          "price": 0.03826,
+          "vol": 2641706.066852,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "XAUTUSDT",
+          "rsi": 21.8,
+          "price": 3551.11,
+          "vol": 2217881.888782,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "SUSDT",
+          "rsi": 22.2,
+          "price": 0.023,
+          "vol": 2322838.615609,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "POLUSDT",
+          "rsi": 23,
+          "price": 0.05208,
+          "vol": 2690422.631127,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "PAXGUSDT",
+          "rsi": 23.5,
+          "price": 3541.09,
+          "vol": 2435584.414927,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "ICPUSDT",
+          "rsi": 23.9,
+          "price": 1.326,
+          "vol": 3246547.86774,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "APTUSDT",
+          "rsi": 24.3,
+          "price": 0.3029,
+          "vol": 2766145.950363,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "AEROUSDT",
+          "rsi": 24.4,
+          "price": 0.3739,
+          "vol": 2855895.10762,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "PENGUUSDT",
+          "rsi": 25,
+          "price": 0.003338,
+          "vol": 2984817.394678,
           "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 73
+      "scanned": 81
     },
     "1h": {
-      "sell": [
-        {
-          "sym": "QNTUSDT",
-          "rsi": 88.2,
-          "price": 132.32,
-          "vol": 6584799.55894,
-          "label": "MUY ALTO"
-        }
-      ],
+      "sell": [],
       "buy": [
+        {
+          "sym": "PEPEUSDT",
+          "rsi": 19.2,
+          "price": 0.00000345,
+          "vol": 23152512.13706452,
+          "label": "BAJO"
+        },
         {
           "sym": "PNUTUSDT",
           "rsi": 20.5,
           "price": 0.0082,
           "vol": 6210593.14453,
           "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "TRUMPUSDT",
+          "rsi": 21.1,
+          "price": 0.694,
+          "vol": 3903442.681747,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "APTUSDT",
+          "rsi": 21.9,
+          "price": 0.3029,
+          "vol": 2766145.950363,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "POLUSDT",
+          "rsi": 22.8,
+          "price": 0.05208,
+          "vol": 2690422.631127,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "SOXLBUSDT",
+          "rsi": 23.1,
+          "price": 32.2,
+          "vol": 5387210.11123,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "FILUSDT",
+          "rsi": 23.6,
+          "price": 0.4251,
+          "vol": 2515604.550975,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "SUSDT",
+          "rsi": 24,
+          "price": 0.023,
+          "vol": 2322838.615609,
+          "label": "SOBREVENDIDO"
+        },
+        {
+          "sym": "KORUBUSDT",
+          "rsi": 24.9,
+          "price": 5.53,
+          "vol": 4412855.1979,
+          "label": "SOBREVENDIDO"
         }
       ],
-      "scanned": 73
+      "scanned": 81
     },
     "4h": {
       "sell": [],
@@ -65,7 +168,7 @@
           "label": "EXTREMO"
         }
       ],
-      "scanned": 73
+      "scanned": 81
     }
   }
 }
